@@ -12,7 +12,7 @@ const site = zudoDoc({
   // explicit so it is never accidentally changed.
   base: "/",
   // ADR-020: templates set the locale explicitly.
-  defaultLocale: "en",
+  defaultLocale: "ja",
   // Graphite is zudo-doc's default look; the allowlist keeps the other packs out of the build.
   themePack: "graphite",
   themePacks: ["graphite"],
@@ -38,18 +38,18 @@ const site = zudoDoc({
   ],
   chromeBindingsModule: "./src/chrome-bindings.tsx",
   headerNav: [
-    { label: "Project", path: "/docs/project", categoryMatch: "project" },
-    { label: "Architecture", path: "/docs/architecture", categoryMatch: "architecture" },
-    { label: "Research", path: "/docs/research", categoryMatch: "research" },
-    { label: "Decisions", path: "/docs/decisions", categoryMatch: "decisions" },
-    { label: "Verification", path: "/docs/verification", categoryMatch: "verification" },
+    { label: "概要", path: "/docs/project", categoryMatch: "project" },
+    { label: "設計", path: "/docs/architecture", categoryMatch: "architecture" },
+    { label: "調査", path: "/docs/research", categoryMatch: "research" },
+    { label: "判断", path: "/docs/decisions", categoryMatch: "decisions" },
+    { label: "検証", path: "/docs/verification", categoryMatch: "verification" },
     {
-      label: "Components",
+      label: "部品",
       path: "/docs/components",
       categoryMatch: "components",
       children: [
-        { label: "Catalog & Records", path: "/docs/components", categoryMatch: "components" },
-        { label: "Raw agent resources", path: "/docs/claude", categoryMatch: "claude", versioned: false },
+        { label: "一覧と記録", path: "/docs/components", categoryMatch: "components" },
+        { label: "根拠データの原本", path: "/docs/claude", categoryMatch: "claude", versioned: false },
       ],
     },
   ],

@@ -1,0 +1,42 @@
+---
+title: 電源
+description: USB-C から LED と 3.3 V までの電源ツリー、保護部品の役割、電圧の余裕。
+sidebar_position: 3
+---
+
+USB-C の 15 V を P15 で受け、Board L で LED 用と 3.3 V 用に分けます。
+
+<div class="flow-figure" tabindex="0" role="region" aria-label="電源ツリー。狭い画面では横にスクロールできます"><img src="/img/circuit/power-tree.svg" alt="USB-C から保護部品、スイッチを通り LED 駆動と 3.3 V に分かれる電源ツリー。内容は下の表と同じ" width="560" height="640" /></div>
+
+## 系統
+
+| 系統 | 名目電圧 | 作る場所 | 使う場所 |
+| --- | --- | --- | --- |
+| VBUS_IN | 5 V、契約後 15 V | USB-C 電源 | U1 と Q1 |
+| VBUS_OUT / VBUS_L | 15 V | Q1 | F1 |
+| V15 | 15 V | F1 と SW2 の後 | U2、U4 |
+| V3P3 | 3.3 V | U4 | U3、RV1、R24 から R26 |
+
+P15 の書込みデータは、5 V / 1.5 A と 15 V / 3 A の 2 つだけを要求し、5 V の間は出力を切る設定です。これは**書き込んで確かめた個体だけ**に当てはまります。
+
+## 保護の範囲
+
+| 部品 | 役割 | 限界 |
+| --- | --- | --- |
+| [D5 SMAJ16A](/docs/components/records/c74561/) | P15 の入力サージを吸収 | 20 V 契約では常時の電圧が定格を超える。出典は写し |
+| [F1](/docs/components/records/bsmd1206-075-30v/) | Board L の過電流 | 反応が遅い自己復帰型。定格 30 V |
+| [D10 SMAJ20A](/docs/components/records/high-diode-smaj20a/) | V15 のサージを吸収 | 試験条件で最大 32.4 V まで上がる |
+
+### 名目条件での余裕
+
+D10 が 12.3 A の試験波形を受けたときの 32.4 V を基準に比べます。実際の波形は測っていないので、「安全」とは言えません。
+
+| 部品 | 基準にした上限 | 32.4 V との差 |
+| --- | --- | --- |
+| [U2 AL8860](/docs/components/records/al8860mp-13/) | 推奨 40 V | 7.6 V 低い |
+| [U4 AP63203](/docs/components/records/ap63203wu-7/) | 絶対最大 35 V、推奨 32 V | 2.6 V 低いが、推奨は 0.4 V 超える |
+| F1 | 定格 30 V | 2.4 V 超える |
+
+P15 では、D5 の試験条件の 26 V と、[U1](/docs/components/records/stusb4500qtr/) の絶対最大 28 V の差が 2 V です。どちらの値も写しの資料に基づきます。
+
+計算の条件は[部品をまたぐ規則](/docs/components/integration/#rule-rail-envelope)にあります。

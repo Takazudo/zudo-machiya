@@ -1,9 +1,35 @@
 ---
-title: Verification
-description: Verification plans and execution reports, each tied to one revision and configuration.
+title: 検証
+description: 何をどこまで確かめたか。机上の確認と、実行していない実物の確認を分けて示す。
 sidebar_position: 1
 ---
 
-No verification has been planned or performed yet.
+机上の確認は通りました。実物の確認は 1 つも行っていません。
 
-For each plan or run, copy `circuit/templates/project-docs/verification/bring-up.mdx` into this directory with a filename that identifies the build and the run. A report starts as a plan and records observations only after they are made; a later successful run never overwrites an earlier failure.
+## 机上で確認したこと
+
+| 対象 | 方法 | 結果 | わからないこと |
+| --- | --- | --- | --- |
+| P15 の同一性 | 固定した元データと 7 つのファイルのハッシュを照合 | 一致 | 手元の個体が同じものか |
+| P15 の CAD | KiCad 10.0.6 の ERC、DRC、回路図と基板の照合 | エラー 0、未接続 0。警告は DRC 48 件、ERC 23 件を 1 件ずつ確認 | 実装の品質 |
+| Board L の CAD | 同上 | エラー 0、未接続 0。警告は DRC 58 件、ERC 6 件 | 同上 |
+| Board L と発注した基板 | 配線、ビア、配置、部品コードを比較 | J3 の扱いと、SW2 の長さ 0 の印刷線だけが違う | 届いた基板の状態 |
+| ファームウェア | 模擬環境のテスト、保護を外す試験、ビルド | 合格 | 実機の動作すべて |
+| 基板と筐体 | 名目形状の重なり、通り道、すき間を計算 | 0.001 mm³ を超える重なり 0 件 | 印刷と組立の誤差 |
+| 部品の根拠 | 36 件の記録と 9 件の規則を検査 | 形式と出典の対応は合格 | 未解決の項目は[各記録](/docs/components/catalog/)に残る |
+
+P15 では、部品どうしの余白 (コートヤード) を今のライブラリの大きさで見直すと 18 組が重なります。パッドの間隔は合格ですが、実装や手直しがしにくい可能性があります。
+
+## 実物で行うこと
+
+| 段階 | 状態 |
+| --- | --- |
+| 届いた基板の識別と目視 | `NOT RUN` |
+| P15 の書込みと 7 項目の確認 | `NOT RUN` |
+| Board L の初めての通電 | `NOT RUN` |
+| マイコンへの書込み | `NOT RUN` |
+| 電流、温度、調光の測定 | `NOT RUN` |
+| 筐体の印刷と組立 | `NOT RUN` |
+| 光の見え方、熱、耐久性 | `NOT RUN` |
+
+[立上げ手順](./bring-up.mdx)に順番と中止条件、[リスク](./risks.mdx)に懸念と閉じ方をまとめました。

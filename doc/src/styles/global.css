@@ -16,3 +16,31 @@
 :root {
   /* e.g. --color-accent: oklch(0.6 0.2 250); */
 }
+
+/* Circuit drawings keep a readable size and scroll sideways instead of shrinking. */
+.wide-figure {
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.wide-figure img {
+  max-width: none;
+  min-width: 60rem;
+  width: 100%;
+  height: auto;
+}
+
+.flow-figure {
+  max-width: 36rem;
+  overflow-x: auto;
+  border-radius: 0.5rem;
+  background: #fff;
+}
+
+.flow-figure img {
+  max-width: none;
+  min-width: 28rem;
+  width: 100%;
+  height: auto;
+}
