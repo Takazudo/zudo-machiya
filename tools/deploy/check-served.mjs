@@ -1,6 +1,6 @@
 // Compare a running copy of the site with the build it should be serving.
 // usage: node tools/deploy/check-served.mjs <origin> [doc/dist] [--wait SECONDS]
-// --wait retries the first request only, for a server or a new hostname that is not up yet.
+// --wait repeats the whole check until it passes, while a server starts or a new version spreads.
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { parseArgs } from "node:util";
@@ -24,18 +24,7 @@ const { values, positionals } = parseArgs({ options: { wait: { type: "string", d
 const [origin, dist = "doc/dist"] = positionals;
 const get = (path) => fetch(origin + path, { redirect: "manual", signal: AbortSignal.timeout(20_000) });
 
-const deadline = Date.now() + Number(values.wait) * 1000;
-for (;;) {
-  const answer = await get("/").then((r) => r.status, (error) => error.cause?.code ?? error.name);
-  if (answer === 200) break;
-  if (Date.now() >= deadline) {
-    console.error(`FAIL ${origin}/ answered ${answer}`);
-    process.exit(1);
-  }
-  await new Promise((resolve) => setTimeout(resolve, 5000));
-}
-
-const found = [];
+let found;
 async function checkFile(name) {
   if (name === "404.html") return;
   const path = name.endsWith(".html") ? pagePath(name) : `/${name}`;
@@ -64,10 +53,22 @@ async function checkRedirect() {
 }
 
 const files = listFiles(dist).map((file) => file.name);
-const jobs = [...files.map((name) => () => checkFile(name)), ...ABSENT.map((path) => () => checkAbsent(path)), checkRedirect];
-await Promise.all(Array.from({ length: 8 }, async () => {
-  for (let job; (job = jobs.pop());) await job();
-}));
+async function checkAll() {
+  found = [];
+  const answer = await get("/").then((r) => r.status, (error) => error.cause?.code ?? error.name);
+  if (answer !== 200) return found.push(`/ answered ${answer}`);
+  const jobs = [...files.map((name) => () => checkFile(name)), ...ABSENT.map((path) => () => checkAbsent(path)), checkRedirect];
+  await Promise.all(Array.from({ length: 8 }, async () => {
+    for (let job; (job = jobs.pop());) await job().catch((error) => found.push(`request failed: ${error.cause?.code ?? error.name}`));
+  }));
+}
+
+const deadline = Date.now() + Number(values.wait) * 1000;
+for (;;) {
+  await checkAll();
+  if (!found.length || Date.now() >= deadline) break;
+  await new Promise((resolve) => setTimeout(resolve, 5000));
+}
 for (const problem of found.sort()) console.error(`FAIL ${problem}`);
 if (found.length) process.exit(1);
-console.log(`PASS ${origin}: ${files.length} files served as built, ${ABSENT.length} other paths are 404`);
+console.log(`PASS ${origin}: ${files.length} files served, all but the HTML byte for byte, ${ABSENT.length} other paths are 404`);

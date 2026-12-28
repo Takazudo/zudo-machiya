@@ -28,7 +28,8 @@
 3. 上の「手動」で公開する。Worker `zudo-machiya` ができる。ドメインがまだないので、続く `live` は失敗する。
 4. Cloudflare で Worker `zudo-machiya` の Settings → Domains & Routes から、Custom Domain `zudo-machiya.zudolab.dev` を付ける。先に、このホスト名を使う DNS レコードや別の Worker がないことを確かめる。
 5. 失敗した `live` だけを再実行する。成果物は 14 日残る。
-6. main への push で自動公開するなら、リポジトリ変数 `CLOUDFLARE_DEPLOY` を `on` にする。
+6. トークンを、下の「Worker ができたあと」の権限のものに入れ替える。
+7. main への push で自動公開するなら、リポジトリ変数 `CLOUDFLARE_DEPLOY` を `on` にする。
 
 ドメインを [wrangler.toml](../../doc/wrangler.toml) に書かないのは、CI の Wrangler 4.177.0 が、使用中のホスト名でも確認なしで付け替えるためです。書かなければ、ゾーンの権限も要りません。
 
@@ -36,10 +37,10 @@
 
 | 時期 | 権限 |
 | --- | --- |
-| 初回 | Account → Workers Scripts → Edit。対象は `CLOUDFLARE_ACCOUNT_ID` のアカウントだけ |
-| Worker ができたあと | 権限を Worker `zudo-machiya` の Editor だけに絞れる |
+| 初回（Worker を作る） | Workers 製品全体の Admin。対象は `CLOUDFLARE_ACCOUNT_ID` のアカウントだけ |
+| Worker ができたあと | Worker `zudo-machiya` だけの Editor。必ず入れ替え、初回のトークンは失効させる |
 
-ゾーン、DNS、KV、R2、D1 の権限は付けません。根拠は [Cloudflare の権限の説明](https://developers.cloudflare.com/workers/authorization/workers/)です。実際のトークンではまだ試していません。`Authentication error [code: 10000]` が出たら、Account Settings → Read を足します。
+ゾーン、DNS、KV、R2、D1 の権限は付けません。根拠は [Cloudflare の権限の説明](https://developers.cloudflare.com/workers/authorization/workers/)です。Editor では Worker を作れず、旧来の Workers Scripts → Edit も Editor に当たると書かれています。実際のトークンではまだ試していません。初回の作成が拒否されたら、まず Admin になっているかを確かめます。
 
 ## 元に戻す
 
