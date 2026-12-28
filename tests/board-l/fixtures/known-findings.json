@@ -1,0 +1,278 @@
+{
+ "note": "Each entry was read individually on 2026-12-28 for KiCad 10.0.6. The strict lists hold what appears only when the rules ignored by the project are enabled.",
+ "erc": [
+  {
+   "signature": "pin_to_pin | warning | Symbol F1 Pin 1 [1, Passive, Line] @0.8382,0.508 | Symbol J2 Pin 2 [2, Unspecified, Line] @0.3429,0.4699",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  },
+  {
+   "signature": "pin_to_pin | warning | Symbol J2 Pin 1 [1, Unspecified, Line] @0.3429,0.4445 | Symbol J2 Pin 2 [2, Unspecified, Line] @0.3429,0.4699",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  },
+  {
+   "signature": "pin_to_pin | warning | Symbol J2 Pin 3 [3, Unspecified, Line] @0.3429,0.4953 | Symbol U3 Pin 14 [PA7, Passive, Line] @1.0795,1.0541",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  },
+  {
+   "signature": "pin_to_pin | warning | Symbol J2 Pin 4 [4, Unspecified, Line] @0.3429,0.5207 | Symbol U3 Pin 12 [PA5, Passive, Line] @1.0795,1.1049",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  },
+  {
+   "signature": "pin_to_pin | warning | Symbol J2 Pin 5 [5, Unspecified, Line] @0.3429,0.5461 | Symbol J2 Pin 6 [6, Unspecified, Line] @0.3429,0.5715",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  },
+  {
+   "signature": "pin_to_pin | warning | Symbol J2 Pin 6 [6, Unspecified, Line] @0.3429,0.5715 | Symbol U3 Pin 5 [VSS/VSSA, Passive, Line] @0.4445,1.0033",
+   "review": "The J2 symbol pins are typed Unspecified. The connection is the net the spec intends."
+  }
+ ],
+ "drc": [
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [NTC_SENSE] of C24 on F.Cu @31.7,27 | Segment of RT1 on F.Silkscreen @31.43,27.515",
+   "review": "A part outline crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [NTC_SENSE] of RT1 on F.Cu @31.75,28.175 | Segment of C24 on F.Silkscreen @31.28,27.71",
+   "review": "A part outline crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [SET] of L1 on F.Cu @13.675,40.3 | Reference field of RS1 @15.8,39.6",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [SET] of U2 on F.Cu @19.745,53.2 | Reference field of R20 @19.8,52.8",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [V3P3] of R24 on F.Cu @22.254,50.825 | Reference field of C21 @21.225,49.075",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 1 [V3P3] of U4 on F.Cu @38.25,58.4 | Reference field of U4 @39.2,58.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 10 [UART_RX] of U3 on F.Cu @33,50.25 | Reference field of U3 @33,50.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 2 [GND] of C24 on F.Cu @30.3,27 | Segment of RT1 on F.Silkscreen @30.57,27.515",
+   "review": "A part outline crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 2 [GND] of RT1 on F.Cu @30.25,28.175 | Segment of C24 on F.Silkscreen @30.72,27.71",
+   "review": "A part outline crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 2 [GND] of U2 on F.Cu @19.085,53.2 | Reference field of R20 @19.8,52.8",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 2 [unconnected-(U4-EN-Pad2)] of U4 on F.Cu @39.2,58.4 | Reference field of U4 @39.2,58.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 3 [GND] of U2 on F.Cu @18.435,53.2 | Reference field of R20 @19.8,52.8",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 3 [V15] of U4 on F.Cu @40.15,58.4 | Reference field of U4 @39.2,58.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 3 [unconnected-(U3-PC15-OSC32_OUT-Pad3)] of U3 on F.Cu @33,54.81 | Reference field of C20 @33.4,53.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 4 [V3P3] of U3 on F.Cu @33,54.16 | Reference field of C20 @33.4,53.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 5 [GND] of U3 on F.Cu @33,53.5 | Reference field of C20 @33.4,53.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 6 [NRST] of U3 on F.Cu @33,52.85 | Reference field of C20 @33.4,53.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 7 [BRIGHT_ADC] of U3 on F.Cu @33,52.2 | Reference field of C20 @33.4,53.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_over_copper | warning | Pad 9 [UART_TX] of U3 on F.Cu @33,50.9 | Reference field of U3 @33,50.4",
+   "review": "Reference text crosses a mask opening, so it may be clipped in print. No copper effect."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C10 on F.Silkscreen @45.34,53.44 | Arc of C11 on F.Silkscreen @45.34,53.81",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C10 on F.Silkscreen @45.34,53.44 | Segment of C11 on F.Silkscreen @45.34,53.66",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C10 on F.Silkscreen @50.16,53.44 | Arc of C11 on F.Silkscreen @50.16,53.81",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C10 on F.Silkscreen @50.16,53.44 | Segment of C11 on F.Silkscreen @50.16,53.66",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C11 on F.Silkscreen @45.34,53.81 | Segment of C10 on F.Silkscreen @46.82,53.59",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C11 on F.Silkscreen @50.16,53.81 | Segment of C10 on F.Silkscreen @48.68,53.59",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C16 on F.Silkscreen @29.035,39.8 | Segment of R25 on F.Silkscreen @29.19,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C18 on F.Silkscreen @55.2,32.42 | Arc of C19 on F.Silkscreen @55.2,31.88",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C18 on F.Silkscreen @55.2,32.42 | Segment of C19 on F.Silkscreen @56,32.19",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C18 on F.Silkscreen @56,32.42 | Arc of C19 on F.Silkscreen @56,31.88",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C18 on F.Silkscreen @56,32.42 | Segment of C19 on F.Silkscreen @56,32.19",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C19 on F.Silkscreen @55.2,31.88 | Segment of C18 on F.Silkscreen @55.2,32.11",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C19 on F.Silkscreen @56,31.88 | Segment of C18 on F.Silkscreen @55.2,32.11",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C24 on F.Silkscreen @29.92,27.4 | Segment of RT1 on F.Silkscreen @29.61,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C24 on F.Silkscreen @29.92,27.4 | Segment of RT1 on F.Silkscreen @30.57,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C24 on F.Silkscreen @32.08,27.4 | Segment of RT1 on F.Silkscreen @31.43,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Arc of C24 on F.Silkscreen @32.08,27.4 | Segment of RT1 on F.Silkscreen @32.39,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Circle of RT1 on F.Silkscreen @31.8,27.775 | Segment of C24 on F.Silkscreen @31.28,27.71",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Circle of U2 on F.Silkscreen @20.375,53.2 | Reference field of R20 @19.8,52.8",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of C21 @21.225,49.075 | Reference field of R24 @22.8,48.8",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of C21 @21.225,49.075 | Segment of R24 on F.Silkscreen @21.494,49.905",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of C21 @21.225,49.075 | Segment of R24 on F.Silkscreen @21.494,51.745",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of TP1 @21.2,56.8 | Segment of R27 on F.Silkscreen @22.14,56.61",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of TP1 @21.2,56.8 | Segment of U2 on F.Silkscreen @20.345,54.26",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Reference field of TP1 @21.2,56.8 | Segment of U2 on F.Silkscreen @20.345,56.4",
+   "review": "Reference text touches a neighbouring outline or text. Legibility only."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C10 on F.Silkscreen @46.82,53.59 | Segment of C11 on F.Silkscreen @45.34,53.66",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C10 on F.Silkscreen @48.68,53.59 | Segment of C11 on F.Silkscreen @50.16,53.66",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C16 on F.Silkscreen @29.185,39.8 | Segment of R25 on F.Silkscreen @29.19,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C16 on F.Silkscreen @29.185,39.8 | Segment of R25 on F.Silkscreen @30.47,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C18 on F.Silkscreen @55.2,32.11 | Segment of C19 on F.Silkscreen @56,32.19",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @29.61,27.4 | Segment of RT1 on F.Silkscreen @29.61,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @29.61,27.4 | Segment of RT1 on F.Silkscreen @30.57,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @30.72,27.71 | Segment of RT1 on F.Silkscreen @30.57,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @31.28,27.71 | Segment of RT1 on F.Silkscreen @31.43,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @32.39,26.6 | Segment of RT1 on F.Silkscreen @31.43,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of C24 on F.Silkscreen @32.39,26.6 | Segment of RT1 on F.Silkscreen @32.39,27.515",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of L2 on F.Silkscreen @34.175,40.675 | Segment of R25 on F.Silkscreen @30.47,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of L2 on F.Silkscreen @34.175,40.675 | Segment of R25 on F.Silkscreen @31.43,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  },
+  {
+   "signature": "silk_overlap | warning | Segment of L2 on F.Silkscreen @34.175,40.675 | Segment of R25 on F.Silkscreen @32.71,40.62",
+   "review": "Outlines of two close parts overlap in ink. Legibility only; the courtyard rule, an error, reports nothing."
+  }
+ ],
+ "strict_erc": [],
+ "strict_drc": [
+  {
+   "signature": "missing_courtyard | warning | Footprint J4 @30.04,58.25",
+   "review": "Bare copper pads without a part body."
+  },
+  {
+   "signature": "missing_courtyard | warning | Footprint TP1 @21,58.4",
+   "review": "Bare copper pads without a part body."
+  },
+  {
+   "signature": "track_not_centered_on_via | warning | Track [BST] on B.Cu, length 2.4042 mm @40.1,52.7 | Via [BST] on F.Cu - B.Cu @38.31,54.4327",
+   "review": "The BST track ends 0.096 mm from the via centre, inside its 0.25 mm radius. KiCad reports the net as routed."
+  }
+ ]
+}
