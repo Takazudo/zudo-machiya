@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-c25803",
+      "record_id": "rec-c25803",
+      "symbol": "0603WAF1003T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c23179",
+      "record_id": "rec-c23179",
+      "symbol": "0603WAF4700T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c21190",
+      "record_id": "rec-c21190",
+      "symbol": "0603WAF1001T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1; R29 net VBUS_IN"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2; R29 net VDD_MID"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c23186",
+      "record_id": "rec-c23186",
+      "symbol": "0603WAF5101T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c21189",
+      "record_id": "rec-c21189",
+      "symbol": "0603WAF0000T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c13585",
+      "record_id": "rec-c13585",
+      "symbol": "CL31A106KBHNNNE",
+      "footprint": "C1206",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c15849",
+      "record_id": "rec-c15849",
+      "symbol": "CL10A105KB8NNNC",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "terminal 1"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "terminal 2"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c14663",
+      "record_id": "rec-c14663",
+      "symbol": "CC0603KRX7R9BB104",
+      "footprint": "C0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "terminal-1",
+          "footprint_pad": "1",
+          "function": "passive terminal"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "terminal-2",
+          "footprint_pad": "2",
+          "function": "passive terminal"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c22807",
+      "record_id": "rec-c22807",
+      "symbol": "0603WAF1503T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "terminal-1",
+          "footprint_pad": "1",
+          "function": "passive terminal; R12 net VBEN"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "terminal-2",
+          "footprint_pad": "2",
+          "function": "passive terminal; R12 net Q1_G"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c17414",
+      "record_id": "rec-c17414",
+      "symbol": "0805W8F1002T5E",
+      "footprint": "R0805",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "terminal-1",
+          "footprint_pad": "1",
+          "function": "passive terminal"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "terminal-2",
+          "footprint_pad": "2",
+          "function": "passive terminal"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c4216",
+      "record_id": "rec-c4216",
+      "symbol": "0603WAF3302T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "terminal-1",
+          "footprint_pad": "1",
+          "function": "passive terminal; R21 net CTRL"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "terminal-2",
+          "footprint_pad": "2",
+          "function": "passive terminal; R21 net GND"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c22775",
+      "record_id": "rec-c22775",
+      "symbol": "0603WAF1000T5E",
+      "footprint": "R0603",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "terminal-1",
+          "footprint_pad": "1",
+          "function": "passive terminal; R27 net BRIGHT_WIPER"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "terminal-2",
+          "footprint_pad": "2",
+          "function": "passive terminal; R27 net BRIGHT_ADC"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    }
+  ]
+}

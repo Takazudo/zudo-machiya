@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-c470643-brightness",
+      "record_ids": [
+        "rec-c470643"
+      ],
+      "fact_ids": [
+        "fact-c470643-board-l-nets",
+        "fact-c470643-resistance",
+        "fact-c470643-tolerance"
+      ],
+      "conditions": "RV1 feeds PA0 through R27 with R22 as wiper pull-down and C22 as filter. Endpoints, direction and an open wiper need checking on the board",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

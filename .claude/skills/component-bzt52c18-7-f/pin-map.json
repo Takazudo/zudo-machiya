@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-c192739",
+      "record_id": "rec-c192739",
+      "symbol": "BZT52C18-7-F_C192739",
+      "footprint": "SOD-123_L2.8-W1.8-LS3.7-RD",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "K",
+          "footprint_pad": "1",
+          "function": "cathode (band end); D9 net VDD_LOC"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "A",
+          "footprint_pad": "2",
+          "function": "anode; D9 net GND"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    }
+  ]
+}

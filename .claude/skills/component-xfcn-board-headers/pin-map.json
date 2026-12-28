@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-c492405",
+      "record_id": "rec-c492405",
+      "symbol": "PZ254V-11-06P",
+      "footprint": "HDR-TH_6P-P2.54-V-M",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "P15 JOUT1 VBUS_OUT conductor A"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "P15 JOUT1 VBUS_OUT conductor B"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "3",
+          "footprint_pad": "3",
+          "function": "P15 JOUT1 ATT"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "4",
+          "footprint_pad": "4",
+          "function": "P15 JOUT1 PDOK"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "5",
+          "footprint_pad": "5",
+          "function": "P15 JOUT1 GND conductor A"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "6",
+          "footprint_pad": "6",
+          "function": "P15 JOUT1 GND conductor B"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    },
+    {
+      "pin_map_id": "pinmap-c2832269",
+      "record_id": "rec-c2832269",
+      "symbol": "PM254V-11-06-H85",
+      "footprint": "HDR-TH_6P-P2.54-V-F",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "1",
+          "footprint_pad": "1",
+          "function": "Board L J2 VBUS_L conductor A"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "2",
+          "footprint_pad": "2",
+          "function": "Board L J2 VBUS_L conductor B"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "3",
+          "footprint_pad": "3",
+          "function": "Board L J2 ATT"
+        },
+        {
+          "symbol_pin": "4",
+          "name": "4",
+          "footprint_pad": "4",
+          "function": "Board L J2 PDOK"
+        },
+        {
+          "symbol_pin": "5",
+          "name": "5",
+          "footprint_pad": "5",
+          "function": "Board L J2 GND conductor A"
+        },
+        {
+          "symbol_pin": "6",
+          "name": "6",
+          "footprint_pad": "6",
+          "function": "Board L J2 GND conductor B"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    }
+  ]
+}

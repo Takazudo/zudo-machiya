@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-c4216-ctrl",
+      "record_ids": [
+        "rec-c4216"
+      ],
+      "fact_ids": [
+        "fact-c4216-resistance",
+        "fact-c4216-rcwv-squared",
+        "fact-c4216-pulse-caveat"
+      ],
+      "conditions": "CTRL divider/RC behavior needs U2 input threshold and source impedance; do not assume result from resistor alone",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-c22775-brightness",
+      "record_ids": [
+        "rec-c22775"
+      ],
+      "fact_ids": [
+        "fact-c22775-resistance",
+        "fact-c22775-rcwv-squared",
+        "fact-c22775-pulse-caveat"
+      ],
+      "conditions": "Potentiometer source impedance, wiper continuity, RC acquisition, ADC reference and clamp response require MCU and potentiometer evidence; the resistor rating alone does not establish sampled performance.",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-c14663-placement",
+      "record_ids": [
+        "rec-c14663"
+      ],
+      "fact_ids": [
+        "fact-c14663-board-p15-nets",
+        "fact-c14663-board-l-nets",
+        "fact-c14663-voltage"
+      ],
+      "conditions": "P15 C35 is gate-to-source on Q1 and sets the switch-on ramp; the other placements decouple rails. Effective capacitance under bias is typical data only",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-c17414-divider",
+      "record_ids": [
+        "rec-c17414"
+      ],
+      "fact_ids": [
+        "fact-c17414-board-l-nets",
+        "fact-c17414-resistance"
+      ],
+      "conditions": "R20 with R21 and C21 filters the 20 kHz PWM into the CTRL level; R24 and R25 pull up PDOK and ATT. Tolerance alone does not bound CTRL",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-c22807-gate",
+      "record_ids": [
+        "rec-c22807"
+      ],
+      "fact_ids": [
+        "fact-c22807-board-p15-nets",
+        "fact-c22807-resistance"
+      ],
+      "conditions": "R12 is 150 kOhm from VBEN to Q1_G and forms the gate divider with R11 100 kOhm. Transient gate stress is not measured",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

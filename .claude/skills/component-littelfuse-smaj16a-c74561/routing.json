@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-c74561",
+      "record_id": "rec-c74561",
+      "aliases": {
+        "mpn": [
+          "SMAJ16A"
+        ],
+        "lcsc": [
+          "C74561"
+        ],
+        "manufacturer": [
+          "Littelfuse"
+        ],
+        "function": [
+          "15V-only input surge TVS"
+        ]
+      },
+      "positive": [
+        "SMAJ16A",
+        "C74561",
+        "Littelfuse SMAJ16A"
+      ],
+      "negative": [
+        "SMAJ16A C999999999",
+        "WrongVendor SMAJ16A"
+      ]
+    }
+  ]
+}

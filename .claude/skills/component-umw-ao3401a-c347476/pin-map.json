@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-umw-ao3401a-c347476",
+      "record_id": "rec-umw-ao3401a-c347476",
+      "symbol": "AO3401A_C347476",
+      "footprint": "SOT-23_L2.9-W1.3-P1.90-LS2.4-BR",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "G",
+          "footprint_pad": "1",
+          "function": "gate; Q1 net Q1_G"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "S",
+          "footprint_pad": "2",
+          "function": "source; Q1 net VBUS_IN"
+        },
+        {
+          "symbol_pin": "3",
+          "name": "D",
+          "footprint_pad": "3",
+          "function": "drain; Q1 net VBUS_OUT"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    }
+  ]
+}

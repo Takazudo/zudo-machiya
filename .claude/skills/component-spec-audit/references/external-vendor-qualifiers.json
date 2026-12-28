@@ -1,4 +1,22 @@
 {
   "schema_version": 1,
-  "vendor_names": []
+  "vendor_names": [
+    "Alpha and Omega Semiconductor (AOS)",
+    "Bourns",
+    "Dailywell",
+    "DEALON",
+    "Diodes Incorporated",
+    "Infineon Technologies",
+    "JSCJ",
+    "Littelfuse",
+    "Murata",
+    "Nexperia",
+    "onsemi",
+    "STMicroelectronics",
+    "Texas Instruments",
+    "Toshiba",
+    "UNI-ROYAL",
+    "Vishay",
+    "YAGEO"
+  ]
 }

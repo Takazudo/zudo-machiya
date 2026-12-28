@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-c74561-board-p15-spec",
+      "record_id": "rec-c74561",
+      "document_title": "P15 r1 schematic specification",
+      "document_number": "scripts/schgen/board_p15_spec.py",
+      "revision": "f700caa21759c2ef99a6296e100664f996eb4b43",
+      "document_date": "not stated",
+      "authoritative_url": "https://raw.githubusercontent.com/Takazudo/zudo-pd/f700caa21759c2ef99a6296e100664f996eb4b43/scripts/schgen/board_p15_spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-28",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "c20281447c89f32e4ed7b7bcd86e9b5bc36df7b24fe522f8f2860a07870cd713",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "source file",
+      "locator": "COMPONENTS table rows and matching NETS and NO_CONNECT rows for D5",
+      "evidence_extract": "D5 1=VBUS_IN, 2=GND"
+    },
+    {
+      "source_id": "src-c74561-primary",
+      "record_id": "rec-c74561",
+      "document_title": "Littelfuse SMAJ Series Surface Mount 400W datasheet",
+      "document_number": "SMAJ series",
+      "revision": "11/20/15 (manufacturer-authored JLCPCB mirror)",
+      "document_date": "2015-11-20",
+      "authoritative_url": "https://jlc-prod-smt.oss-eu-central-1.aliyuncs.com/smtDataManualFile/8588880421753139200-C74561.pdf?response-content-disposition=attachment%3B%20filename%3DC74561.pdf%3B%20filename%2A%3DUTF-8%27%27C74561.pdf",
+      "alternate_authoritative_url": "https://www.littelfuse.com/assetdocs/tvs-diodes-smaj-datasheet?assetguid=13c2a823-03b8-4d1f-9ddc-9b44670aed9d",
+      "retrieval_date": "2026-09-21",
+      "authority_class": "MANUFACTURER_MIRROR",
+      "sha256": "3f987f8fc0988aae0f14259b9d1953f26bdfe2525bbc4fc636477f6b221fc38a",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 1,
+      "printed_page_label": "2",
+      "locator": "Page2 Electrical Characteristics exact SMAJ16A row; page1 notes/features; page5 Dimensions and solder pads",
+      "evidence_extract": "SMAJ16A unidirectional: VR16V; VBR17.8..19.7V at1mA; VCmax26V at15.4A; IRmax1uA atVR, TA25C. 400W10/1000us nonrepetitive pulse with5x5mm copper per terminal, derated above initialTJ25C. Typical VBR temperature coefficient0.1%/C, not guaranteed or a VC coefficient. SMA body3.99..4.60x2.40..2.79mm,height1.90..2.29mm,terminalspan4.80..5.28mm. Cathode band. Pads Iwidth>=1.8mm,J/Llength>=2.1mm,Kgap<=2.3mm. Manufacturer primary2025PDF text independently reviewed online matches these selected values; direct binary download403, retained hash belongs to this2015manufacturer-authored mirror."
+    },
+    {
+      "source_id": "src-c74561-identity",
+      "record_id": "rec-c74561",
+      "document_title": "SMAJ16A distributor identity",
+      "document_number": "C74561",
+      "revision": "2026-09-21",
+      "document_date": "2026-09-21",
+      "authoritative_url": "https://jlcpcb.com/partdetail/Littelfuse-SMAJ16A/C74561",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-09-21",
+      "authority_class": "DISTRIBUTOR_IDENTITY",
+      "sha256": "a5e9bca7729e4864503806880b26b9027d6b6a0414dcdf760f797ae474e10afc",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "web",
+      "locator": "Product identity table manufacturer/MPN/LCSC/package rows",
+      "evidence_extract": "{\"lcsc\":\"C74561\",\"manufacturer\":\"Littelfuse\",\"mpn\":\"SMAJ16A\",\"variant\":\"unidirectional SMA TVS\"}",
+      "identity_extract_sha256": "a5e9bca7729e4864503806880b26b9027d6b6a0414dcdf760f797ae474e10afc",
+      "refresh_policy": "VOLATILE-HTML",
+      "refresh_note": "Live Sep21 JLCPCB stock19186,available order19077; volatile and not reserved. Electrical ratings use manufacturer PDF, not catalog leakage typo. Identity extract locked separately. Live HTML bytes are not deterministic."
+    }
+  ]
+}

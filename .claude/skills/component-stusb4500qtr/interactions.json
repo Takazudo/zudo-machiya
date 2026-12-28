@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-stusb-netlist",
+      "record_ids": [
+        "rec-stusb4500qtr"
+      ],
+      "fact_ids": [
+        "fact-stusb-pin-states",
+        "fact-stusb-ccdb",
+        "fact-stusb-disch",
+        "fact-stusb-vbus-vs-disch",
+        "fact-stusb-vben"
+      ],
+      "conditions": "U1.24 VDD is on VDD_LOC, fed from VBUS_IN through R29 1k and R30 470R and clamped by D9; U1.18 reaches VBUS_IN through R14 470R; U1.9 reaches VBUS_OUT through R13 470R; U1.16 drives the Q1 gate through R12 150k; U1.1/U1.5 bridge to CC1/CC2 through R19/R20; RESET is strapped to GND by R21; VREG_2V7 has only C30 and pogo pad J3.3",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-stusb-safe-power",
+      "record_ids": [
+        "rec-stusb4500qtr"
+      ],
+      "fact_ids": [
+        "fact-stusb-supplies",
+        "fact-stusb-load-time",
+        "fact-stusb-vben"
+      ],
+      "conditions": "First power without Board L from a current-limited 5 V-only source. The P15 grounds VSYS, so the supply is VDD within the documented 4.1..22 V range. Use a common-ground I2C programmer on the J2 pogo pads with jig-side pull-ups, wait beyond TLOAD, and confirm the Q1 gate stays deasserted while detached",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-stusb-nvm-verification",
+      "record_ids": [
+        "rec-stusb4500qtr"
+      ],
+      "fact_ids": [
+        "fact-stusb-nvm-load",
+        "fact-stusb-volatile-pdo",
+        "fact-stusb-artifact",
+        "fact-stusb-endurance"
+      ],
+      "conditions": "Capture factory 40 bytes; diff intended normalized 40-byte image; write once within verified endurance; read all 40 bytes; reset and read; remove all power long enough for rails to collapse and read again; decode PDO/polarity/discharge fields and negotiate each intended profile",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-stusb-state-bench",
+      "record_ids": [
+        "rec-stusb4500qtr"
+      ],
+      "fact_ids": [
+        "fact-stusb-state-sequence",
+        "fact-stusb-discharge-registers",
+        "fact-stusb-fault-status",
+        "fact-stusb-vben"
+      ],
+      "conditions": "Observe unpowered Rd, reset Hi-Z, startup load, attach/negotiation, SNK_READY, detach, hard reset, lower-PDO transition, forced fault, VBUS discharge, and VBUS_EN_SNK plus ATT/PDOK polarity with scope and register snapshots, probing through the J3 debug pads",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-stusb-cc-termination",
+      "record_ids": [
+        "rec-stusb4500qtr"
+      ],
+      "fact_ids": [
+        "fact-stusb-ccdb"
+      ],
+      "conditions": "R19/R20 0R bridges implement ST's dead-battery sink topology (CC1DB to CC1, CC2DB to CC2). R17/R18 5.1k external Rd stay DNP because fitting them parallels the always-on internal Rd to about 2.55k and leaves the Type-C sink window. D6/D7 PESD24VS1UB CC clamps stay DNP; if fitted, the cathode faces CC",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skill": "component-littelfuse-smaj16a-c74561",
+  "records": [
+    {
+      "record_id": "rec-c74561",
+      "line_id": "line-c74561",
+      "candidate_id": null,
+      "kind": "standalone",
+      "parent_record_id": null,
+      "mpn": "SMAJ16A",
+      "manufacturer": "Littelfuse",
+      "lcsc": "C74561",
+      "package": "SMA_Littelfuse_SMAJ16A_C74561",
+      "source_ids": [
+        "src-c74561-board-p15-spec",
+        "src-c74561-primary",
+        "src-c74561-identity"
+      ],
+      "fact_ids": [
+        "fact-c74561-manufacturer",
+        "fact-c74561-identity",
+        "fact-c74561-standoff",
+        "fact-c74561-vbr-min",
+        "fact-c74561-vbr-max",
+        "fact-c74561-clamp",
+        "fact-c74561-ipp",
+        "fact-c74561-peak-power",
+        "fact-c74561-vbr-tempco-typ",
+        "fact-c74561-pad-gap-max",
+        "fact-c74561-polarity",
+        "fact-c74561-board-p15-nets"
+      ],
+      "interaction_ids": [],
+      "open_domains": [
+        "primary-specification",
+        "machiya-as-built-connection"
+      ]
+    }
+  ]
+}

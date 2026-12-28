@@ -1,0 +1,468 @@
+{
+  "schema_version": 1,
+  "routes": [
+    {
+      "route_id": "route-c25803",
+      "record_id": "rec-c25803",
+      "aliases": {
+        "mpn": [
+          "0603WAF1003T5E"
+        ],
+        "lcsc": [
+          "C25803"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF1003T5E",
+        "C25803",
+        "UNI-ROYAL 0603WAF1003T5E",
+        "resistor 0603WAF1003T5E"
+      ],
+      "negative": [
+        "0",
+        "6",
+        "0",
+        "3",
+        "W",
+        "A",
+        "F",
+        "1",
+        "0",
+        "0",
+        "3",
+        "T",
+        "5",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "route_id": "route-c23179",
+      "record_id": "rec-c23179",
+      "aliases": {
+        "mpn": [
+          "0603WAF4700T5E"
+        ],
+        "lcsc": [
+          "C23179"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF4700T5E",
+        "C23179",
+        "UNI-ROYAL 0603WAF4700T5E",
+        "resistor 0603WAF4700T5E"
+      ],
+      "negative": [
+        "0",
+        "6",
+        "0",
+        "3",
+        "W",
+        "A",
+        "F",
+        "4",
+        "7",
+        "0",
+        "0",
+        "T",
+        "5",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "route_id": "route-c21190",
+      "record_id": "rec-c21190",
+      "aliases": {
+        "mpn": [
+          "0603WAF1001T5E"
+        ],
+        "lcsc": [
+          "C21190"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF1001T5E",
+        "C21190",
+        "UNI-ROYAL 0603WAF1001T5E",
+        "resistor 0603WAF1001T5E"
+      ],
+      "negative": [
+        "0",
+        "6",
+        "0",
+        "3",
+        "W",
+        "A",
+        "F",
+        "1",
+        "0",
+        "0",
+        "1",
+        "T",
+        "5",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "route_id": "route-c23186",
+      "record_id": "rec-c23186",
+      "aliases": {
+        "mpn": [
+          "0603WAF5101T5E"
+        ],
+        "lcsc": [
+          "C23186"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF5101T5E",
+        "C23186",
+        "UNI-ROYAL 0603WAF5101T5E",
+        "resistor 0603WAF5101T5E"
+      ],
+      "negative": [
+        "0",
+        "6",
+        "0",
+        "3",
+        "W",
+        "A",
+        "F",
+        "5",
+        "1",
+        "0",
+        "1",
+        "T",
+        "5",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "route_id": "route-c21189",
+      "record_id": "rec-c21189",
+      "aliases": {
+        "mpn": [
+          "0603WAF0000T5E"
+        ],
+        "lcsc": [
+          "C21189"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "jumper"
+        ]
+      },
+      "positive": [
+        "0603WAF0000T5E",
+        "C21189",
+        "UNI-ROYAL 0603WAF0000T5E",
+        "jumper 0603WAF0000T5E"
+      ],
+      "negative": [
+        "0",
+        "6",
+        "0",
+        "3",
+        "W",
+        "A",
+        "F",
+        "0",
+        "0",
+        "0",
+        "0",
+        "T",
+        "5",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "8"
+      ]
+    },
+    {
+      "route_id": "route-c13585",
+      "record_id": "rec-c13585",
+      "aliases": {
+        "mpn": [
+          "CL31A106KBHNNNE"
+        ],
+        "lcsc": [
+          "C13585"
+        ],
+        "manufacturer": [
+          "Samsung Electro-Mechanics"
+        ],
+        "function": [
+          "ceramic capacitor"
+        ]
+      },
+      "positive": [
+        "CL31A106KBHNNNE",
+        "C13585",
+        "Samsung Electro-Mechanics CL31A106KBHNNNE",
+        "ceramic capacitor CL31A106KBHNNNE"
+      ],
+      "negative": [
+        "C",
+        "L",
+        "3",
+        "1",
+        "A",
+        "1",
+        "0",
+        "6",
+        "K",
+        "B",
+        "H",
+        "N",
+        "N",
+        "N",
+        "E",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "7"
+      ]
+    },
+    {
+      "route_id": "route-c15849",
+      "record_id": "rec-c15849",
+      "aliases": {
+        "mpn": [
+          "CL10A105KB8NNNC"
+        ],
+        "lcsc": [
+          "C15849"
+        ],
+        "manufacturer": [
+          "Samsung Electro-Mechanics"
+        ],
+        "function": [
+          "ceramic capacitor"
+        ]
+      },
+      "positive": [
+        "CL10A105KB8NNNC",
+        "C15849",
+        "Samsung Electro-Mechanics CL10A105KB8NNNC",
+        "ceramic capacitor CL10A105KB8NNNC"
+      ],
+      "negative": [
+        "C",
+        "L",
+        "1",
+        "0",
+        "A",
+        "1",
+        "0",
+        "5",
+        "K",
+        "B",
+        "8",
+        "N",
+        "N",
+        "N",
+        "C",
+        " ",
+        "C",
+        "9",
+        "9",
+        "9",
+        "9",
+        "9",
+        "7"
+      ]
+    },
+    {
+      "route_id": "route-c14663",
+      "record_id": "rec-c14663",
+      "aliases": {
+        "mpn": [
+          "CC0603KRX7R9BB104"
+        ],
+        "lcsc": [
+          "C14663"
+        ],
+        "manufacturer": [
+          "Yageo"
+        ],
+        "function": [
+          "100 nF 50 V MLCC"
+        ]
+      },
+      "positive": [
+        "CC0603KRX7R9BB104",
+        "C14663"
+      ],
+      "negative": [
+        "CC0603KRX7R9BB103 C999005"
+      ]
+    },
+    {
+      "route_id": "route-c22807",
+      "record_id": "rec-c22807",
+      "aliases": {
+        "mpn": [
+          "0603WAF1503T5E"
+        ],
+        "lcsc": [
+          "C22807"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "150 kOhm resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF1503T5E",
+        "C22807"
+      ],
+      "negative": [
+        "0603WAF1502T5E C999008"
+      ]
+    },
+    {
+      "route_id": "route-c17414",
+      "record_id": "rec-c17414",
+      "aliases": {
+        "mpn": [
+          "0805W8F1002T5E"
+        ],
+        "lcsc": [
+          "C17414"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "10 kOhm resistor"
+        ]
+      },
+      "positive": [
+        "0805W8F1002T5E",
+        "C17414"
+      ],
+      "negative": [
+        "0805W8F1001T5E C999013"
+      ]
+    },
+    {
+      "route_id": "route-c4216",
+      "record_id": "rec-c4216",
+      "aliases": {
+        "mpn": [
+          "0603WAF3302T5E"
+        ],
+        "lcsc": [
+          "C4216"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "33 kOhm resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF3302T5E",
+        "C4216"
+      ],
+      "negative": [
+        "0603WAF3301T5E C999027"
+      ]
+    },
+    {
+      "route_id": "route-c22775",
+      "record_id": "rec-c22775",
+      "aliases": {
+        "mpn": [
+          "0603WAF1000T5E"
+        ],
+        "lcsc": [
+          "C22775"
+        ],
+        "manufacturer": [
+          "UNI-ROYAL"
+        ],
+        "function": [
+          "100 Ohm brightness ADC series resistor"
+        ]
+      },
+      "positive": [
+        "0603WAF1000T5E",
+        "C22775"
+      ],
+      "negative": [
+        "0603WAF1001T5E C999028"
+      ]
+    }
+  ]
+}

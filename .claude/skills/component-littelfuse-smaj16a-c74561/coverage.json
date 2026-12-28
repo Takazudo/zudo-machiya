@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "coverage": [
+    {
+      "coverage_id": "cov-c74561-primary-specification",
+      "record_id": "rec-c74561",
+      "domain": "primary-specification",
+      "status": "OPEN",
+      "reason": "Manufacturer-authored mirror is hash-locked and agrees with primary web text; primary PDF binary download denied403. No primary-binary verification is claimed.",
+      "fact_ids": [
+        "fact-c74561-manufacturer",
+        "fact-c74561-identity",
+        "fact-c74561-standoff",
+        "fact-c74561-vbr-min",
+        "fact-c74561-vbr-max",
+        "fact-c74561-clamp",
+        "fact-c74561-ipp",
+        "fact-c74561-peak-power",
+        "fact-c74561-vbr-tempco-typ",
+        "fact-c74561-pad-gap-max",
+        "fact-c74561-polarity"
+      ],
+      "blocking_fact_ids": [
+        "fact-c74561-manufacturer",
+        "fact-c74561-standoff",
+        "fact-c74561-vbr-min",
+        "fact-c74561-vbr-max",
+        "fact-c74561-clamp",
+        "fact-c74561-ipp",
+        "fact-c74561-peak-power",
+        "fact-c74561-vbr-tempco-typ",
+        "fact-c74561-pad-gap-max",
+        "fact-c74561-polarity"
+      ]
+    },
+    {
+      "coverage_id": "cov-c74561-as-built",
+      "record_id": "rec-c74561",
+      "domain": "machiya-as-built-connection",
+      "status": "OPEN",
+      "reason": "Nets come from the pinned schematic specification. No received board has been inspected or measured.",
+      "fact_ids": [
+        "fact-c74561-board-p15-nets"
+      ],
+      "blocking_fact_ids": []
+    }
+  ]
+}

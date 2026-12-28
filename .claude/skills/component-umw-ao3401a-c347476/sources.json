@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "source_id": "src-umw-ao3401a-c347476-board-p15-spec",
+      "record_id": "rec-umw-ao3401a-c347476",
+      "document_title": "P15 r1 schematic specification",
+      "document_number": "scripts/schgen/board_p15_spec.py",
+      "revision": "f700caa21759c2ef99a6296e100664f996eb4b43",
+      "document_date": "not stated",
+      "authoritative_url": "https://raw.githubusercontent.com/Takazudo/zudo-pd/f700caa21759c2ef99a6296e100664f996eb4b43/scripts/schgen/board_p15_spec.py",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-12-28",
+      "authority_class": "PROJECT_GENERATOR",
+      "sha256": "c20281447c89f32e4ed7b7bcd86e9b5bc36df7b24fe522f8f2860a07870cd713",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 0,
+      "printed_page_label": "source file",
+      "locator": "COMPONENTS table rows and matching NETS and NO_CONNECT rows for Q1",
+      "evidence_extract": "Q1 1=Q1_G, 2=VBUS_IN, 3=VBUS_OUT"
+    },
+    {
+      "source_id": "src-umw-ao3401a-c347476-datasheet",
+      "record_id": "rec-umw-ao3401a-c347476",
+      "document_title": "UMW AO3401A P-Channel Enhancement MOSFET",
+      "document_number": "AO3401A",
+      "revision": "document retrieved 2026-08-02",
+      "document_date": "undated",
+      "authoritative_url": "https://www.umw-ic.com/static/pdf/c9d58224f731ff9fc35c005d79a7a9bf.pdf",
+      "alternate_authoritative_url": "",
+      "retrieval_date": "2026-08-02",
+      "authority_class": "MANUFACTURER_PRIMARY",
+      "sha256": "fd1ac814d5a5f489f565fb8abf63812335c561fb11d24d4b4f752381070c8139",
+      "availability": "AVAILABLE",
+      "physical_pdf_page_index": 1,
+      "printed_page_label": "2",
+      "locator": "Page 1 pin figure and absolute maximum table; page 2 electrical-characteristics table; Figures 9-11 SOA/thermal",
+      "evidence_extract": "Exact UMW P-channel AO3401A: pins G/S/D=1/2/3; VDS -30 V, VGS +/-12 V; RDS(on) max 50/65/120 mOhm at -10/-4.5/-2.5 V drive. Ported into zudo-pd from the zudo-led-lamp bundle component-umw-ao3401a-c347476 at led-lamp commit e4e2dfd39811ccfba2bb36fb78b0b74a80c6eb1e; the datasheet bytes/hash are unchanged from that port."
+    }
+  ]
+}
