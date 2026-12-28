@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-pesd24vs1ub-cc-dnp",
+      "record_ids": [
+        "rec-pesd24vs1ub-c85382"
+      ],
+      "fact_ids": [
+        "fact-pesd24vs1ub-c85382-board-p15-nets",
+        "fact-pesd24vs1ub-capacitance",
+        "fact-pesd24vs1ub-standoff"
+      ],
+      "conditions": "D6/D7 are unpopulated positions on CC1/CC2. Fitting them needs a fresh check of clamp level and PD signaling",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

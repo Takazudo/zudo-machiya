@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-umw-ao3401a-netlist",
+      "record_ids": [
+        "rec-umw-ao3401a-c347476"
+      ],
+      "fact_ids": [
+        "fact-umw-ao3401a-vgs",
+        "fact-umw-ao3401a-body-diode"
+      ],
+      "conditions": "Q1.1 gate is on Q1_G with R11 100k to VBUS_IN, R12 150k to VBEN and C35 100n gate-to-source; Q1.2 source is VBUS_IN; Q1.3 drain is VBUS_OUT. Verify the assembled orientation. Reversed source/drain or gate-source excursion beyond +/-12 V is a deterministic blocker",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-umw-ao3401a-bench",
+      "record_ids": [
+        "rec-umw-ao3401a-c347476"
+      ],
+      "fact_ids": [
+        "fact-umw-ao3401a-rdson",
+        "fact-umw-ao3401a-threshold",
+        "fact-umw-ao3401a-thermal",
+        "fact-umw-ao3401a-soa"
+      ],
+      "conditions": "Scope VGS, VDS, inrush and steady current at the negotiated 15 V; confirm off leakage/body-diode direction, case temperature and SOA margin with Board L as the load",
+      "verdict": "NEEDS BENCH"
+    },
+    {
+      "interaction_id": "int-umw-ao3401a-pdo3-exposure",
+      "record_ids": [
+        "rec-umw-ao3401a-c347476"
+      ],
+      "fact_ids": [
+        "fact-umw-ao3401a-vgs"
+      ],
+      "conditions": "Epic-investigation finding: on a factory-default (unreprogrammed) STUSB4500 NVM, PDO3 (20 V) has highest priority and a 20 V-capable PD source negotiates it before any 15V-only reprogram is applied (doc/src/content/docs/inbox/nvm-programming.md). With VBEN asserted and VBUS_IN at 20 V, the Q1 gate divider (R11 100k/R12 56k) puts Vgs at approximately -12.82 V (fact-umw-ao3401a-vgs-pdo3-margin), exceeding the AO3401A's +/-12 V gate absolute maximum (fact-umw-ao3401a-vgs) by about 0.82 V. This bundle records the numbers only; the wave-6 decision task decides the provision (NVM reprogram-before-first-attach gate, a resistor-value change, an added clamp/limiter, or another mitigation).",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

@@ -70,8 +70,14 @@ firmware, chassis and test directories, these files differ on purpose:
 - project name and title: `package.json`, `doc/package.json`,
   `circuit.config.ts`, `doc/zfb.config.ts`
 - favicons: `doc/public/favicon*`
-- project text: `README.md`, `project/index.mdx`, `project/next-actions.mdx`,
-  `architecture/index.mdx` and `architecture/overview.mdx` under
+- project text: `README.md`, every page outside `components/` under
   `doc/src/content/docs/`, and this section
-- only here: `.github/`, `LICENSE.starter`, `pnpm-lock.yaml`; the template's
+- Japanese site: `defaultLocale` and the header labels in `doc/zfb.config.ts`
+- figure styles: two classes at the end of `doc/src/styles/global.css`
+- content binding: `check:content` in `package.json`, run by `check`, and its row
+  in `circuit/WORKFLOW.md`
+- evidence and publication data: the `component-*` bundles, the inventory, routing
+  and rule files, `circuit/publication/`, and the pages generated from them
+- only here: `.github/`, `LICENSE.starter`, `pnpm-lock.yaml`, `circuit/drawings/`,
+  `doc/public/img/`, `doc/public/models/`; the template's
   `_gitignore` is `.gitignore` here

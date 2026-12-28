@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "pin_maps": [
+    {
+      "pin_map_id": "pinmap-bhfuse-075",
+      "record_id": "rec-bsmd1206-075-30v",
+      "symbol": "BSMD1206-075-30V",
+      "footprint": "F1206",
+      "pins": [
+        {
+          "symbol_pin": "1",
+          "name": "VBUS_L",
+          "footprint_pad": "1",
+          "function": "upstream input; F1 net VBUS_L"
+        },
+        {
+          "symbol_pin": "2",
+          "name": "V15_FUSED",
+          "footprint_pad": "2",
+          "function": "fused switch feed; F1 net V15_FUSED"
+        }
+      ],
+      "reviewed_by": "Imported from zudo-pd f700caa; pin numbers rechecked against the pinned schematic specification on 2026-12-28"
+    }
+  ]
+}

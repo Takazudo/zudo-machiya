@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "interactions": [
+    {
+      "interaction_id": "int-c5446803-power-cut",
+      "record_ids": [
+        "rec-c5446803"
+      ],
+      "fact_ids": [
+        "fact-c5446803-board-l-nets",
+        "fact-c5446803-rating",
+        "fact-c5446803-terminals"
+      ],
+      "conditions": "SW2 opens the V15 feed to both converters. In OFF, pin 3 carries the fused feed although it has no PCB net. Inrush, bounce and contact life are not measured",
+      "verdict": "NEEDS BENCH"
+    }
+  ]
+}

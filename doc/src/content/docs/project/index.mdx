@@ -1,22 +1,36 @@
 ---
 title: Machiya の概要
-description: C Panorama ランプの設計目標と R01 で確認する範囲。
+description: C Panorama ランプ R01 の構成、今わかっていること、まだ確かめていないこと。
 sidebar_position: 1
 ---
 
-Machiya は C Panorama 用の LED ランプです。R01 では、電源入力と LED 制御を別々の基板に分け、同じ筐体に収めることを目指します。
+Machiya は、C Panorama という四角い筐体に収める LED ランプです。USB-C から受けた 15 V で 24 個の電球色 LED を光らせ、底のつまみで明るさを変えます。
 
-## 設計の範囲
+**R01 の設計データはそろいましたが、実物では何も確かめていません。** 通電、書込み、点灯、組立はすべて `NOT RUN` です。このサイトは製造や発注の承認ではありません。
 
-| 対象 | 目標 | 現在の状態 |
-| --- | --- | --- |
-| 電源入力 | 共有の P15 を変更せずに使う | 照合待ち |
-| LED 制御 | Board L とファームウェアを移植する | 移植前 |
-| 筐体 | 基板と部品の収まりを確認する | 寸法確認前 |
+<ModelStage src="/models/machiya-r05.stage.json" id="overview" title="C Panorama 筐体と基板" height="30rem" load="click" lang="ja" />
 
-使用環境、製作台数、操作方法の詳細は未確定です。実機での通電や点灯は未確認です。
+3D 表示が使えない場合は、[筐体のページ](../architecture/chassis.mdx#3d-を使わずに見る)に同じ内容の図と表があります。
 
-## 作業を続けるには
+## 構成と現在の状態
 
-[次の作業](./next-actions.mdx) と [構成案](../architecture/overview.mdx) を参照してください。
-[部品一覧](/docs/components/) は登録された根拠資料から生成します。
+| 対象 | 役割 | 机上で確かめたこと | 残っていること |
+| --- | --- | --- | --- |
+| [P15](../architecture/power.mdx) | USB PD で 15 V を受ける共有基板。変更せずに使う | 固定した元データと 7 つのファイルが一致。KiCad のエラー 0 件 | 個体ごとの NVM 書込みと確認 |
+| [Board L](../architecture/schematic.mdx) | LED の駆動、3.3 V 電源、マイコン、つまみ、スイッチ | 発注した基板と配線、配置、部品コードが一致。KiCad のエラー 0 件 | 届いた基板の確認と測定 |
+| [ファームウェア](../architecture/firmware.mdx) | 調光、温度による減光、異常時の消灯 | 模擬環境のテストとビルドが成功 | 書込みと実動作 |
+| [筐体](../architecture/chassis.mdx) | 基板を固定し、光を拡散する | 名目寸法で部品の重なり 0 件 | 印刷、組立、熱、光の見え方 |
+
+## 先に知っておくこと
+
+- **LED の電流は上限を超える可能性があります。** 調光を全開にしたときの計算では、最も条件の悪い列が 88.6 から 96.9 mA になり、LED の絶対最大定格 90 mA を超えることがあります。ファームウェアは出力を 75.2 % に抑えますが、保証にはなりません。[電流の余裕](../research/led-current.mdx)に計算をまとめました。
+- **書き込んでいない P15 を Board L につながないでください。** 5 V をそのまま通すか、20 V を要求するおそれがあります。[立上げ手順](../verification/bring-up.mdx)の順に確かめます。
+- **決めていないことが残っています。** J3 の扱い、書込みに使うツールチェーン、装飾パネルなどは[未決定の事項](../decisions/open-decisions.mdx)にあります。
+
+## 読む順番
+
+1. [構成](../architecture/overview.mdx)と[電源](../architecture/power.mdx)で全体をつかむ
+2. [注記付き回路図](../architecture/schematic.mdx)と[配線](../architecture/wiring.mdx)で接続を追う
+3. [リスク](../verification/risks.mdx)と[立上げ手順](../verification/bring-up.mdx)で次に確かめることを知る
+
+部品ごとの定格と出典は[部品の一覧](/docs/components/)にあります。このページ群の説明と部品の記録が食い違うときは、部品の記録が正です。

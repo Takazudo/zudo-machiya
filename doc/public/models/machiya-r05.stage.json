@@ -1,0 +1,2449 @@
+{
+ "version": 1,
+ "title": "C Panorama 筐体と基板 (名目形状)",
+ "sources": [
+  {
+   "id": "lamp",
+   "url": "machiya-r05.glb",
+   "sha256": "4fb7dc427a658dda6012b19a83fc13f0f2aed0dba86cfe3cafe99872afbcdb52"
+  }
+ ],
+ "layers": [
+  {
+   "id": "top",
+   "label": "蓋と天板",
+   "layers": [
+    {
+     "id": "roof",
+     "label": "天板",
+     "match": "F2",
+     "explode": [
+      0,
+      115,
+      0
+     ]
+    },
+    {
+     "id": "trim",
+     "label": "トリム",
+     "match": "K3",
+     "explode": [
+      0,
+      100,
+      0
+     ]
+    },
+    {
+     "id": "roof-diffuser",
+     "label": "天面の拡散板",
+     "match": "A2",
+     "explode": [
+      0,
+      85,
+      0
+     ]
+    },
+    {
+     "id": "lid",
+     "label": "蓋",
+     "match": "N3",
+     "explode": [
+      0,
+      60,
+      0
+     ]
+    },
+    {
+     "id": "lid-magnets",
+     "label": "蓋側の磁石",
+     "match": "K2*",
+     "explode": [
+      0,
+      45,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "panels",
+   "label": "側面パネル (無地)",
+   "layers": [
+    {
+     "id": "f11",
+     "label": "パネル 正面",
+     "match": "F11",
+     "explode": [
+      0,
+      0,
+      60
+     ]
+    },
+    {
+     "id": "f12",
+     "label": "パネル 右",
+     "match": "F12",
+     "explode": [
+      60,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "f13",
+     "label": "パネル 背面",
+     "match": "F13",
+     "explode": [
+      0,
+      0,
+      -60
+     ]
+    },
+    {
+     "id": "f14",
+     "label": "パネル 左",
+     "match": "F14",
+     "explode": [
+      -60,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "diffusers",
+   "label": "側面の拡散板",
+   "layers": [
+    {
+     "id": "a11",
+     "label": "拡散板 正面",
+     "match": "A11",
+     "explode": [
+      0,
+      0,
+      30
+     ]
+    },
+    {
+     "id": "a12",
+     "label": "拡散板 右",
+     "match": "A12",
+     "explode": [
+      30,
+      0,
+      0
+     ]
+    },
+    {
+     "id": "a13",
+     "label": "拡散板 背面",
+     "match": "A13",
+     "explode": [
+      0,
+      0,
+      -30
+     ]
+    },
+    {
+     "id": "a14",
+     "label": "拡散板 左",
+     "match": "A14",
+     "explode": [
+      -30,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frame",
+   "label": "フレーム",
+   "match": [
+    "N2",
+    "K1*"
+   ]
+  },
+  {
+   "id": "plaque",
+   "label": "銘板",
+   "match": "F3",
+   "explode": [
+    0,
+    -20,
+    25
+   ]
+  },
+  {
+   "id": "board-l",
+   "label": "Board L",
+   "explode": [
+    0,
+    12,
+    0
+   ],
+   "layers": [
+    {
+     "id": "l-j3",
+     "label": "J3 (有無は要確認)",
+     "match": "L.J3"
+    },
+    {
+     "id": "l-controls",
+     "label": "つまみとスイッチ",
+     "match": [
+      "L.RV1",
+      "L.SW2"
+     ]
+    },
+    {
+     "id": "l-leds",
+     "label": "LED 24 個",
+     "match": "L.LED*"
+    },
+    {
+     "id": "l-parts",
+     "label": "そのほかの部品",
+     "match": "/^L\\.(?!pcb$|LED|J3$|RV1$|SW2$)/"
+    },
+    {
+     "id": "l-pcb",
+     "label": "基板",
+     "match": "L.pcb"
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "label": "P15",
+   "explode": [
+    0,
+    -20,
+    0
+   ],
+   "layers": [
+    {
+     "id": "p-parts",
+     "label": "部品",
+     "match": "/^P\\.(?!pcb$)/"
+    },
+    {
+     "id": "p-pcb",
+     "label": "基板",
+     "match": "P.pcb"
+    }
+   ]
+  },
+  {
+   "id": "fasteners",
+   "label": "基板の固定",
+   "uncut": true,
+   "layers": [
+    {
+     "id": "screws-top",
+     "label": "M3 × 25 ねじ",
+     "match": "H1*",
+     "explode": [
+      0,
+      32,
+      0
+     ]
+    },
+    {
+     "id": "spacers-between",
+     "label": "基板間スペーサー",
+     "match": "S2*",
+     "explode": [
+      0,
+      -4,
+      0
+     ]
+    },
+    {
+     "id": "spacers-l",
+     "label": "Board L のスペーサー",
+     "match": "S3*",
+     "explode": [
+      0,
+      -26,
+      0
+     ]
+    },
+    {
+     "id": "spacers-p",
+     "label": "P15 のスペーサー",
+     "match": "S1*",
+     "explode": [
+      0,
+      -34,
+      0
+     ]
+    },
+    {
+     "id": "nut-p15",
+     "label": "P15 のナット",
+     "match": "H36",
+     "explode": [
+      0,
+      -10,
+      0
+     ]
+    },
+    {
+     "id": "nuts-base",
+     "label": "底板の下のナット",
+     "match": "/^H3[1-5]$/",
+     "explode": [
+      0,
+      -75,
+      0
+     ]
+    },
+    {
+     "id": "screw-p15",
+     "label": "M3 × 14 ねじ",
+     "match": "H2*",
+     "explode": [
+      0,
+      -60,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "base",
+   "label": "底板",
+   "match": "F4",
+   "explode": [
+    0,
+    -45,
+    0
+   ]
+  },
+  {
+   "id": "feet",
+   "label": "脚",
+   "layers": [
+    {
+     "id": "inserts",
+     "label": "ねじ込みナット",
+     "match": "H5*",
+     "explode": [
+      0,
+      -20,
+      0
+     ]
+    },
+    {
+     "id": "feet-bodies",
+     "label": "脚",
+     "match": "N4*",
+     "explode": [
+      0,
+      -70,
+      0
+     ]
+    },
+    {
+     "id": "foot-screws",
+     "label": "脚のねじ",
+     "match": "H4*",
+     "explode": [
+      0,
+      -90,
+      0
+     ]
+    }
+   ]
+  }
+ ],
+ "parts": {
+  "F11": {
+   "label": "正面パネル",
+   "facts": [
+    [
+     "説明",
+     "無地の 3U 20HP。装飾は未採用"
+    ]
+   ]
+  },
+  "F12": {
+   "label": "右パネル",
+   "facts": [
+    [
+     "説明",
+     "無地の 3U 20HP"
+    ]
+   ]
+  },
+  "F13": {
+   "label": "背面パネル",
+   "facts": [
+    [
+     "説明",
+     "無地の 3U 20HP"
+    ]
+   ]
+  },
+  "F14": {
+   "label": "左パネル",
+   "facts": [
+    [
+     "説明",
+     "無地の 3U 20HP"
+    ]
+   ]
+  },
+  "F2": {
+   "label": "天板",
+   "facts": [
+    [
+     "説明",
+     "厚さ 1.6 mm"
+    ]
+   ]
+  },
+  "F3": {
+   "label": "銘板",
+   "facts": [
+    [
+     "説明",
+     "下へ抜く"
+    ]
+   ]
+  },
+  "F4": {
+   "label": "底板",
+   "facts": [
+    [
+     "説明",
+     "厚さ 1.6 mm。操作窓と通気口がある"
+    ]
+   ]
+  },
+  "A11": {
+   "label": "側面の拡散板"
+  },
+  "A12": {
+   "label": "側面の拡散板"
+  },
+  "A13": {
+   "label": "側面の拡散板"
+  },
+  "A14": {
+   "label": "側面の拡散板"
+  },
+  "A2": {
+   "label": "天面の拡散板",
+   "facts": [
+    [
+     "説明",
+     "蓋の上から載せる"
+    ]
+   ]
+  },
+  "N2": {
+   "label": "フレーム",
+   "facts": [
+    [
+     "説明",
+     "PA12。3U レールとパイロット穴 160 個が一体"
+    ]
+   ]
+  },
+  "N3": {
+   "label": "蓋",
+   "facts": [
+    [
+     "説明",
+     "PA12。磁石で留まる"
+    ]
+   ]
+  },
+  "N41": {
+   "label": "脚"
+  },
+  "N42": {
+   "label": "脚"
+  },
+  "N43": {
+   "label": "脚"
+  },
+  "N44": {
+   "label": "脚"
+  },
+  "H41": {
+   "label": "脚のねじ"
+  },
+  "H42": {
+   "label": "脚のねじ"
+  },
+  "H43": {
+   "label": "脚のねじ"
+  },
+  "H44": {
+   "label": "脚のねじ"
+  },
+  "H51": {
+   "label": "ねじ込みナット"
+  },
+  "H52": {
+   "label": "ねじ込みナット"
+  },
+  "H53": {
+   "label": "ねじ込みナット"
+  },
+  "H54": {
+   "label": "ねじ込みナット"
+  },
+  "K11": {
+   "label": "フレーム側の磁石"
+  },
+  "K12": {
+   "label": "フレーム側の磁石"
+  },
+  "K13": {
+   "label": "フレーム側の磁石"
+  },
+  "K14": {
+   "label": "フレーム側の磁石"
+  },
+  "K21": {
+   "label": "蓋側の磁石"
+  },
+  "K22": {
+   "label": "蓋側の磁石"
+  },
+  "K23": {
+   "label": "蓋側の磁石"
+  },
+  "K24": {
+   "label": "蓋側の磁石"
+  },
+  "K3": {
+   "label": "トリム",
+   "facts": [
+    [
+     "説明",
+     "天板の下の薄い枠"
+    ]
+   ]
+  },
+  "S11": {
+   "label": "P15 の下のスペーサー"
+  },
+  "S12": {
+   "label": "P15 の下のスペーサー"
+  },
+  "S13": {
+   "label": "P15 の下のスペーサー"
+  },
+  "S21": {
+   "label": "基板間のスペーサー (11.0 mm)"
+  },
+  "S22": {
+   "label": "基板間のスペーサー (11.0 mm)"
+  },
+  "S31": {
+   "label": "Board L だけのスペーサー"
+  },
+  "S32": {
+   "label": "Board L だけのスペーサー"
+  },
+  "S33": {
+   "label": "Board L だけのスペーサー"
+  },
+  "H11": {
+   "label": "基板ねじ M3 × 25"
+  },
+  "H12": {
+   "label": "基板ねじ M3 × 25"
+  },
+  "H13": {
+   "label": "基板ねじ M3 × 25"
+  },
+  "H14": {
+   "label": "基板ねじ M3 × 25"
+  },
+  "H15": {
+   "label": "基板ねじ M3 × 25"
+  },
+  "H21": {
+   "label": "基板ねじ M3 × 14"
+  },
+  "H31": {
+   "label": "M3 ナット"
+  },
+  "H32": {
+   "label": "M3 ナット"
+  },
+  "H33": {
+   "label": "M3 ナット"
+  },
+  "H34": {
+   "label": "M3 ナット"
+  },
+  "H35": {
+   "label": "M3 ナット"
+  },
+  "H36": {
+   "label": "M3 ナット"
+  },
+  "L.pcb": {
+   "label": "Board L の基板",
+   "facts": [
+    [
+     "外形",
+     "60 × 60 mm"
+    ]
+   ]
+  },
+  "L.LED4": {
+   "label": "Board L LED4",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C19": {
+   "label": "Board L C19",
+   "facts": [
+    [
+     "値",
+     "1uF/50V"
+    ],
+    [
+     "型番",
+     "CL10A105KB8NNNC"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c15849/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED6": {
+   "label": "Board L LED6",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED12": {
+   "label": "Board L LED12",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R36": {
+   "label": "Board L R36",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C10": {
+   "label": "Board L C10",
+   "facts": [
+    [
+     "値",
+     "10uF/50V"
+    ],
+    [
+     "型番",
+     "CL31A106KBHNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13585/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R32": {
+   "label": "Board L R32",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C22": {
+   "label": "Board L C22",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R34": {
+   "label": "Board L R34",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.U4": {
+   "label": "Board L U4",
+   "facts": [
+    [
+     "値",
+     "AP63203WU-7"
+    ],
+    [
+     "型番",
+     "AP63203WU-7"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/ap63203wu-7/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED15": {
+   "label": "Board L LED15",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.RT1": {
+   "label": "Board L RT1",
+   "facts": [
+    [
+     "値",
+     "NTC 10k B3380"
+    ],
+    [
+     "型番",
+     "NCP18XH103F03RB"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13564/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R24": {
+   "label": "Board L R24",
+   "facts": [
+    [
+     "値",
+     "10k"
+    ],
+    [
+     "型番",
+     "0805W8F1002T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c17414/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED18": {
+   "label": "Board L LED18",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R30": {
+   "label": "Board L R30",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.RS1": {
+   "label": "Board L RS1",
+   "facts": [
+    [
+     "値",
+     "200mR 1% 2W"
+    ],
+    [
+     "型番",
+     "RLP25FEER200"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/rlp25feer200/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED11": {
+   "label": "Board L LED11",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.L1": {
+   "label": "Board L L1",
+   "facts": [
+    [
+     "値",
+     "33uH"
+    ],
+    [
+     "型番",
+     "FXL0630-330-M"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/fxl0630-330-m/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED13": {
+   "label": "Board L LED13",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R33": {
+   "label": "Board L R33",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.D11": {
+   "label": "Board L D11",
+   "facts": [
+    [
+     "値",
+     "SS26"
+    ],
+    [
+     "型番",
+     "SS26"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/ro-ss26/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C11": {
+   "label": "Board L C11",
+   "facts": [
+    [
+     "値",
+     "10uF/50V"
+    ],
+    [
+     "型番",
+     "CL31A106KBHNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13585/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.F1": {
+   "label": "Board L F1",
+   "facts": [
+    [
+     "値",
+     "PPTC 750mA/30V"
+    ],
+    [
+     "型番",
+     "BSMD1206-075-30V"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/bsmd1206-075-30v/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.U3": {
+   "label": "Board L U3",
+   "facts": [
+    [
+     "値",
+     "STM32G031F8P6"
+    ],
+    [
+     "型番",
+     "STM32G031F8P6"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c529334/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C12": {
+   "label": "Board L C12",
+   "facts": [
+    [
+     "値",
+     "10uF/50V"
+    ],
+    [
+     "型番",
+     "CL31A106KBHNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13585/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R25": {
+   "label": "Board L R25",
+   "facts": [
+    [
+     "値",
+     "10k"
+    ],
+    [
+     "型番",
+     "0805W8F1002T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c17414/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED8": {
+   "label": "Board L LED8",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R21": {
+   "label": "Board L R21",
+   "facts": [
+    [
+     "値",
+     "33k"
+    ],
+    [
+     "型番",
+     "0603WAF3302T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c4216/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED23": {
+   "label": "Board L LED23",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED3": {
+   "label": "Board L LED3",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED19": {
+   "label": "Board L LED19",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED24": {
+   "label": "Board L LED24",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C14": {
+   "label": "Board L C14",
+   "facts": [
+    [
+     "値",
+     "10uF/50V"
+    ],
+    [
+     "型番",
+     "CL31A106KBHNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13585/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED2": {
+   "label": "Board L LED2",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED14": {
+   "label": "Board L LED14",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R22": {
+   "label": "Board L R22",
+   "facts": [
+    [
+     "値",
+     "100k wiper pull-down"
+    ],
+    [
+     "型番",
+     "0603WAF1003T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c25803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.U2": {
+   "label": "Board L U2",
+   "facts": [
+    [
+     "値",
+     "AL8860MP-13"
+    ],
+    [
+     "型番",
+     "AL8860MP-13"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/al8860mp-13/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R35": {
+   "label": "Board L R35",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R37": {
+   "label": "Board L R37",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C24": {
+   "label": "Board L C24",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.L2": {
+   "label": "Board L L2",
+   "facts": [
+    [
+     "値",
+     "4.7uH"
+    ],
+    [
+     "型番",
+     "FNR4030S4R7MT"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/fnr4030s4r7mt/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R20": {
+   "label": "Board L R20",
+   "facts": [
+    [
+     "値",
+     "10k"
+    ],
+    [
+     "型番",
+     "0805W8F1002T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c17414/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.D10": {
+   "label": "Board L D10",
+   "facts": [
+    [
+     "値",
+     "SMAJ20A"
+    ],
+    [
+     "型番",
+     "SMAJ20A"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/high-diode-smaj20a/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C16": {
+   "label": "Board L C16",
+   "facts": [
+    [
+     "値",
+     "22uF/25V"
+    ],
+    [
+     "型番",
+     "CL21A226MAQNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/cl21a226maqnnne/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED9": {
+   "label": "Board L LED9",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED16": {
+   "label": "Board L LED16",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED1": {
+   "label": "Board L LED1",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED20": {
+   "label": "Board L LED20",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED5": {
+   "label": "Board L LED5",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R27": {
+   "label": "Board L R27",
+   "facts": [
+    [
+     "値",
+     "100R"
+    ],
+    [
+     "型番",
+     "0603WAF1000T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c22775/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C13": {
+   "label": "Board L C13",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED7": {
+   "label": "Board L LED7",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R31": {
+   "label": "Board L R31",
+   "facts": [
+    [
+     "値",
+     "33R 1% 1W"
+    ],
+    [
+     "型番",
+     "FRC2512F33R0TS"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2934070/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED10": {
+   "label": "Board L LED10",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C18": {
+   "label": "Board L C18",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C21": {
+   "label": "Board L C21",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C17": {
+   "label": "Board L C17",
+   "facts": [
+    [
+     "値",
+     "22uF/25V"
+    ],
+    [
+     "型番",
+     "CL21A226MAQNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/cl21a226maqnnne/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED22": {
+   "label": "Board L LED22",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.R26": {
+   "label": "Board L R26",
+   "facts": [
+    [
+     "値",
+     "100k"
+    ],
+    [
+     "型番",
+     "0603WAF1003T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c25803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED21": {
+   "label": "Board L LED21",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.LED17": {
+   "label": "Board L LED17",
+   "facts": [
+    [
+     "値",
+     "2835 3000K CRI80"
+    ],
+    [
+     "型番",
+     "HL-AM-2835H421W-S1-08-HR3"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c210315/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C15": {
+   "label": "Board L C15",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.C20": {
+   "label": "Board L C20",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.SW2": {
+   "label": "Board L SW2",
+   "facts": [
+    [
+     "値",
+     "Power ON/OFF slide"
+    ],
+    [
+     "型番",
+     "SS-12D01-G020"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c5446803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.RV1": {
+   "label": "Board L RV1",
+   "facts": [
+    [
+     "値",
+     "10k brightness pot"
+    ],
+    [
+     "型番",
+     "RK10J11E0034"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c470643/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.J3": {
+   "label": "Board L J3",
+   "facts": [
+    [
+     "値",
+     "SWD 1x5 (hand-fit)"
+    ],
+    [
+     "型番",
+     "PZ254V-11-05P"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ],
+    [
+     "実装",
+     "届いた基板での有無は未確認"
+    ]
+   ],
+   "href": "/docs/components/records/c492404/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "L.J2": {
+   "label": "Board L J2",
+   "facts": [
+    [
+     "値",
+     "2.54mm 1x6 female"
+    ],
+    [
+     "型番",
+     "PM254V-11-06-H85"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c2832269/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.pcb": {
+   "label": "P15 の基板",
+   "facts": [
+    [
+     "外形",
+     "27 × 40 mm"
+    ]
+   ]
+  },
+  "P.R22": {
+   "label": "P15 R22",
+   "facts": [
+    [
+     "値",
+     "100k"
+    ],
+    [
+     "型番",
+     "0603WAF1003T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c25803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.U1": {
+   "label": "P15 U1",
+   "facts": [
+    [
+     "値",
+     "STUSB4500QTR"
+    ],
+    [
+     "型番",
+     "STUSB4500QTR"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/stusb4500qtr/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.D5": {
+   "label": "P15 D5",
+   "facts": [
+    [
+     "値",
+     "SMAJ16A"
+    ],
+    [
+     "型番",
+     "SMAJ16A"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c74561/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C30": {
+   "label": "P15 C30",
+   "facts": [
+    [
+     "値",
+     "1uF/50V"
+    ],
+    [
+     "型番",
+     "CL10A105KB8NNNC"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c15849/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R19": {
+   "label": "P15 R19",
+   "facts": [
+    [
+     "値",
+     "0R"
+    ],
+    [
+     "型番",
+     "0603WAF0000T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c21189/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C38": {
+   "label": "P15 C38",
+   "facts": [
+    [
+     "値",
+     "1uF/50V"
+    ],
+    [
+     "型番",
+     "CL10A105KB8NNNC"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c15849/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.D9": {
+   "label": "P15 D9",
+   "facts": [
+    [
+     "値",
+     "BZT52C18-7-F"
+    ],
+    [
+     "型番",
+     "BZT52C18-7-F"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c192739/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R14": {
+   "label": "P15 R14",
+   "facts": [
+    [
+     "値",
+     "470R"
+    ],
+    [
+     "型番",
+     "0603WAF4700T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c23179/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.Q1": {
+   "label": "P15 Q1",
+   "facts": [
+    [
+     "値",
+     "AO3401A"
+    ],
+    [
+     "型番",
+     "AO3401A"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/umw-ao3401a-c347476/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C2": {
+   "label": "P15 C2",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R23": {
+   "label": "P15 R23",
+   "facts": [
+    [
+     "値",
+     "100k"
+    ],
+    [
+     "型番",
+     "0603WAF1003T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c25803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R11": {
+   "label": "P15 R11",
+   "facts": [
+    [
+     "値",
+     "100k"
+    ],
+    [
+     "型番",
+     "0603WAF1003T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c25803/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.J1": {
+   "label": "P15 J1",
+   "facts": [
+    [
+     "値",
+     "TYPE-C-31-M-17"
+    ],
+    [
+     "型番",
+     "TYPE-C-31-M-17"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/type-c-31-m-17/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R30": {
+   "label": "P15 R30",
+   "facts": [
+    [
+     "値",
+     "470R"
+    ],
+    [
+     "型番",
+     "0603WAF4700T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c23179/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R20": {
+   "label": "P15 R20",
+   "facts": [
+    [
+     "値",
+     "0R"
+    ],
+    [
+     "型番",
+     "0603WAF0000T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c21189/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R12": {
+   "label": "P15 R12",
+   "facts": [
+    [
+     "値",
+     "150k"
+    ],
+    [
+     "型番",
+     "0603WAF1503T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c22807/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C34": {
+   "label": "P15 C34",
+   "facts": [
+    [
+     "値",
+     "1uF/50V"
+    ],
+    [
+     "型番",
+     "CL10A105KB8NNNC"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c15849/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R29": {
+   "label": "P15 R29",
+   "facts": [
+    [
+     "値",
+     "1k"
+    ],
+    [
+     "型番",
+     "0603WAF1001T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c21190/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.JOUT1": {
+   "label": "P15 JOUT1",
+   "facts": [
+    [
+     "値",
+     "2.54mm 1x6 male"
+    ],
+    [
+     "型番",
+     "PZ254V-11-06P"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c492405/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R13": {
+   "label": "P15 R13",
+   "facts": [
+    [
+     "値",
+     "470R"
+    ],
+    [
+     "型番",
+     "0603WAF4700T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c23179/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.R21": {
+   "label": "P15 R21",
+   "facts": [
+    [
+     "値",
+     "0R"
+    ],
+    [
+     "型番",
+     "0603WAF0000T5E"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c21189/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C35": {
+   "label": "P15 C35",
+   "facts": [
+    [
+     "値",
+     "100nF/50V"
+    ],
+    [
+     "型番",
+     "CC0603KRX7R9BB104"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c14663/",
+   "linkLabel": "部品の根拠を見る"
+  },
+  "P.C1": {
+   "label": "P15 C1",
+   "facts": [
+    [
+     "値",
+     "10uF/50V"
+    ],
+    [
+     "型番",
+     "CL31A106KBHNNNE"
+    ],
+    [
+     "形状",
+     "図面から起こした簡略形"
+    ]
+   ],
+   "href": "/docs/components/records/c13585/",
+   "linkLabel": "部品の根拠を見る"
+  }
+ },
+ "views": [
+  {
+   "id": "rear-low",
+   "label": "背面の下",
+   "direction": [
+    0.25,
+    0.04,
+    -1
+   ]
+  },
+  {
+   "id": "under",
+   "label": "斜め下",
+   "direction": [
+    0.35,
+    -1,
+    -0.6
+   ]
+  },
+  {
+   "id": "above",
+   "label": "斜め上",
+   "direction": [
+    0.6,
+    0.3,
+    1
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "label": "USB-C",
+   "part": "P.J1"
+  },
+  {
+   "label": "調光つまみ",
+   "part": "L.RV1"
+  },
+  {
+   "label": "電源スイッチ",
+   "part": "L.SW2"
+  },
+  {
+   "label": "J3 (SWD)",
+   "part": "L.J3"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "assembled",
+   "label": "組立",
+   "view": "iso",
+   "dimensions": false
+  },
+  {
+   "id": "exploded",
+   "label": "分解",
+   "view": "iso",
+   "explode": 1
+  },
+  {
+   "id": "boards",
+   "label": "基板",
+   "view": "above",
+   "layers": {
+    "top": "hide",
+    "panels": "hide",
+    "diffusers": "hide",
+    "frame": "hide",
+    "plaque": "hide",
+    "feet": "hide",
+    "base": "hide"
+   }
+  },
+  {
+   "id": "boards-below",
+   "label": "基板の下側",
+   "view": "under",
+   "layers": {
+    "top": "hide",
+    "panels": "hide",
+    "diffusers": "hide",
+    "frame": "hide",
+    "plaque": "hide",
+    "feet": "hide",
+    "base": "hide"
+   },
+   "notes": true
+  },
+  {
+   "id": "section",
+   "label": "断面",
+   "view": "right",
+   "section": {
+    "axis": "x",
+    "at": 0.5
+   }
+  },
+  {
+   "id": "usb",
+   "label": "USB 側",
+   "view": "rear-low",
+   "layers": {
+    "top": "hide",
+    "panels": "hide",
+    "diffusers": "hide"
+   }
+  },
+  {
+   "id": "under",
+   "label": "底の操作部",
+   "view": "under",
+   "notes": true
+  },
+  {
+   "id": "size",
+   "label": "寸法",
+   "view": "front",
+   "dimensions": true,
+   "projection": "orthographic"
+  }
+ ]
+}

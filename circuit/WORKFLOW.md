@@ -62,6 +62,7 @@ Run these from the project root.
 | `pnpm circuit:check` | Canonical offline validation of the evidence contract (`zudo-circuit-doc validate`) | No |
 | `pnpm circuit:generate` | Regenerate component pages and the preflight report (`zudo-circuit-doc generate`) | No |
 | `pnpm circuit:doctor` | Report required and optional tools (`zudo-circuit-doc doctor`) | No |
+| `pnpm check:content` | Compare the inventory, circuit drawings and 3D definition with the board specs. Part of `pnpm check` | No |
 | `pnpm check` | Validate, compare a dry-run generation against committed output, check previews, type-check the doc site | No |
 | `pnpm build` | Publish selected models, generate, build the site | No |
 | `pnpm check:site` | Post-build checks: built references, publication scan, strict link check | No |

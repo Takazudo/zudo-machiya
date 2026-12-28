@@ -1,0 +1,54 @@
+---
+title: 注記付き回路図
+description: P15 の電源入力、Board L の LED 駆動と制御を、注意点と一緒に 3 枚の図で示す。
+sidebar_position: 4
+---
+
+実装する部品がどうつながるかを 3 枚に分けました。青い番号は注意点、緑の札は同じ名前どうしがつながる信号です。
+
+図は回路の仕様から部品名、値、接続を読み取って描いています。原本は KiCad の[回路図](https://github.com/Takazudo/zudo-machiya/tree/main/hardware/board-l/boards/board-l)です。
+
+## P15: USB-C から 15 V を受ける
+
+<div class="wide-figure" tabindex="0" role="region" aria-label="P15 の回路図。横にスクロールできます">
+  <img src="/img/circuit/p15-power-input.svg" alt="USB-C の VBUS を Q1 で切り替え、15 V 契約の後に JOUT1 へ出す回路" width="1160" height="660" />
+</div>
+
+[図だけを開く](/img/circuit/p15-power-input.svg)
+
+U1 が USB PD の契約を行い、15 V になってから Q1 のゲートを引いて出力をつなぎます。U1 の電源は R29 と R30 を通し、D9 で抑えます。RESET は GND に固定してあるため、設定の読直しには電源の入れ直しが必要です。
+
+P15 の元データは [zudo-pd](https://github.com/Takazudo/zudo-pd/tree/f700caa21759c2ef99a6296e100664f996eb4b43/boards/board-p15) にあり、ここには複製していません。
+
+## Board L: LED を定電流で駆動する
+
+<div class="wide-figure" tabindex="0" role="region" aria-label="LED 駆動の回路図。横にスクロールできます">
+  <img src="/img/circuit/board-l-led-drive.svg" alt="15 V をヒューズとスイッチに通し、AL8860 で 8 列の LED を駆動する回路" width="1160" height="620" />
+</div>
+
+[図だけを開く](/img/circuit/board-l-led-drive.svg)
+
+RS1 の両端が 0.1 V になるように U2 が電流を保ちます。LED_N と LED_P はどちらも高速に上下する配線です。広い銅箔にすると雑音が増えます。
+
+## Board L: 3.3 V とマイコン
+
+<div class="wide-figure" tabindex="0" role="region" aria-label="制御部の回路図。横にスクロールできます">
+  <img src="/img/circuit/board-l-control.svg" alt="15 V から 3.3 V を作り、マイコンがつまみと温度を読んで PWM を出す回路" width="1160" height="680" />
+</div>
+
+[図だけを開く](/img/circuit/board-l-control.svg)
+
+つまみの読取り線が切れると、R22 が電圧を下げて暗い側に寄せます。ただし、すべての断線や接触不良を見つけられるわけではありません。
+
+## 図に描いていないこと
+
+次の端子は、図を読みやすくするために省いています。実際の基板ではつながっています。
+
+| 部品 | 省いた端子 | つなぎ先 |
+| --- | --- | --- |
+| P15 の U1 | 10、12、13、22、25 | GND |
+| Board L の J3 | 4 | V3P3 |
+| Board L の J3 | 5 | GND |
+| Board L の J4 | 3 | GND |
+
+電源の近くに置くコンデンサーなど、位置に意味がある部品は図の下に文で書きました。基板上の実際の位置は [KiCad の基板データ](https://github.com/Takazudo/zudo-machiya/blob/main/hardware/board-l/boards/board-l/board-l.kicad_pcb)で確かめてください。

@@ -4,6 +4,34 @@
     {
       "path": "favicon.svg",
       "reason": "Site favicon shipped by the zudo-doc scaffold; not component evidence or CAD."
+    },
+    {
+      "path": "img/circuit/overview.svg",
+      "reason": "Block diagram drawn by circuit/drawings/draw.py; not CAD or manufacturing data."
+    },
+    {
+      "path": "img/circuit/power-tree.svg",
+      "reason": "Power tree drawn by circuit/drawings/draw.py; not CAD or manufacturing data."
+    },
+    {
+      "path": "img/circuit/p15-power-input.svg",
+      "reason": "Annotated P15 input diagram drawn by circuit/drawings/draw.py from the pinned specification; not CAD or manufacturing data."
+    },
+    {
+      "path": "img/circuit/board-l-led-drive.svg",
+      "reason": "Annotated Board L LED drive diagram drawn by circuit/drawings/draw.py from board_l_spec.py; not CAD or manufacturing data."
+    },
+    {
+      "path": "img/circuit/board-l-control.svg",
+      "reason": "Annotated Board L control diagram drawn by circuit/drawings/draw.py from board_l_spec.py; not CAD or manufacturing data."
+    },
+    {
+      "path": "models/machiya-r05.glb",
+      "reason": "Project-owned nominal assembly built by mechanical/build.py. Parts are boxes and cylinders from drawing dimensions; it holds no supplier 3D data and no decorative panels."
+    },
+    {
+      "path": "models/machiya-r05.stage.json",
+      "reason": "Viewer definition written by circuit/drawings/stage.py for the assembly above."
     }
   ]
 }
