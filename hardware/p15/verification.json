@@ -1,0 +1,143 @@
+{
+  "schema": "zudo-machiya/p15-verification/1",
+  "scope": "source identity and CAD data only; no programmed or physical acceptance",
+  "upstream_revision": "f700caa21759c2ef99a6296e100664f996eb4b43",
+  "artifacts": {
+    "pcb": {
+      "sha256": "97acc5f4c712f0be01dbc5d6809a5bd17ecdceb97f3e6a831bef94500117d065",
+      "result": "MATCH"
+    },
+    "schematic-spec": {
+      "sha256": "c20281447c89f32e4ed7b7bcd86e9b5bc36df7b24fe522f8f2860a07870cd713",
+      "result": "MATCH"
+    },
+    "schematic-generated": {
+      "sha256": "bdb1c38b351471748e4b04c179afa3b2dc902fe3bea6f75ca5a13a318b5273cd",
+      "result": "MATCH"
+    },
+    "nvm-image": {
+      "sha256": "76622e14862e53cf318b24eb662f7dc9f34d48134867cf954b30c195c26e8eeb",
+      "result": "MATCH"
+    },
+    "nvm-decode": {
+      "sha256": "1734baffec3c356b687cfdb06a87fad5402c18a0fecb3ea7d0d7f1b9f56e945c",
+      "result": "MATCH"
+    },
+    "population-bom": {
+      "sha256": "23d6e2902307ce3920c405abe3296600610bcd5b54f0cca67ee0a8291ecfd59f",
+      "result": "MATCH"
+    },
+    "population-cpl": {
+      "sha256": "a9116d1b9f1d7f092531173a7c8f4d49f4a4c282b9a88f449a89b0da3e030ce6",
+      "result": "MATCH"
+    }
+  },
+  "kicad": {
+    "image": "kicad/kicad@sha256:18693567392b80da435f9fa952ce3a3e534c66eb5a6033f5b9c80aa3b19dd3ec",
+    "version": "10.0.6",
+    "checks": {
+      "drc": {
+        "warnings": {
+          "lib_footprint_mismatch": 28,
+          "silk_edge_clearance": 2,
+          "silk_over_copper": 2,
+          "text_height": 16
+        },
+        "errors": 0,
+        "ignored_rules": [
+          "duplicate_footprints",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch",
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries"
+        ],
+        "unconnected": 0,
+        "schematic_parity": {
+          "extra_footprint": 3
+        }
+      },
+      "drc_stored_fill": {
+        "warnings": {
+          "lib_footprint_mismatch": 28,
+          "silk_edge_clearance": 2,
+          "silk_over_copper": 2,
+          "text_height": 16
+        },
+        "errors": 0,
+        "ignored_rules": [
+          "duplicate_footprints",
+          "footprint_filters_mismatch",
+          "footprint_type_mismatch",
+          "missing_courtyard",
+          "track_not_centered_on_via",
+          "tuning_profile_track_geometries"
+        ],
+        "unconnected": 0,
+        "schematic_parity": {
+          "extra_footprint": 3
+        }
+      },
+      "drc_strict": {
+        "warnings": {
+          "footprint_type_mismatch": 1,
+          "lib_footprint_mismatch": 28,
+          "missing_courtyard": 2,
+          "silk_edge_clearance": 2,
+          "silk_over_copper": 2,
+          "text_height": 16,
+          "track_not_centered_on_via": 2
+        },
+        "errors": 0,
+        "ignored_rules": [],
+        "unconnected": 0,
+        "schematic_parity": {
+          "extra_footprint": 3
+        }
+      },
+      "erc": {
+        "warnings": {
+          "pin_to_pin": 23
+        },
+        "errors": 0,
+        "ignored_rules": [
+          "footprint_filter",
+          "four_way_junction",
+          "simulation_model_issue",
+          "single_global_label"
+        ]
+      },
+      "erc_strict": {
+        "warnings": {
+          "pin_to_pin": 23
+        },
+        "errors": 0,
+        "ignored_rules": []
+      }
+    }
+  },
+  "results": {
+    "source_identity": "PASS",
+    "nvm_image": "PASS",
+    "version": "PASS",
+    "connectivity": "PASS",
+    "board": "PASS",
+    "mate": "PASS",
+    "population": "PASS",
+    "findings": "PASS"
+  },
+  "physical": {
+    "unit_identity": "NOT RUN",
+    "incoming_inspection": "NOT RUN",
+    "programmed": "NOT RUN",
+    "seating_with_board_l": "NOT RUN",
+    "powered": "NOT RUN",
+    "P15-NVM-1": "NOT RUN",
+    "P15-NVM-2": "NOT RUN",
+    "P15-NVM-3": "NOT RUN",
+    "P15-NVM-4": "NOT RUN",
+    "P15-NVM-5": "NOT RUN",
+    "P15-NVM-6": "NOT RUN",
+    "P15-NVM-7": "NOT RUN"
+  }
+}

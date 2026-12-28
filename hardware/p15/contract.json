@@ -1,0 +1,110 @@
+{
+  "schema": "zudo-machiya/p15-contract/1",
+  "scope": "変更しない共有基板 P15 r1 の同一性と接続条件。ハッシュや CAD の一致は、電気的、機械的、書込済み、実機の合格を意味しない。",
+  "upstream": {
+    "repository": "https://github.com/Takazudo/zudo-pd",
+    "revision": "f700caa21759c2ef99a6296e100664f996eb4b43",
+    "license": "この固定リビジョンのルートに LICENSE ファイルはない。基板データは複製せず、固定リビジョンから読み取り専用で参照する。",
+    "record": {
+      "path": "boards/board-p15/shared-reference.json",
+      "sha256": "39153522969adcbd6608aeccc5fadb6e41e33f81a231287fe907c69073baea74"
+    },
+    "tools": {
+      "scripts/pcb/board-p15/verify-shared-reference.py": "d760fefe8268635fbba946556885632e5fea3e36743536c7aaf72af9cdb3ecff",
+      "scripts/pcb/board-p15/nvm-image.py": "01187cba4116289f4a155498e82c3f49b774450dbde7d7e411e07981c63e9dbc"
+    }
+  },
+  "artifacts": {
+    "pcb": {"path": "boards/board-p15/board-p15-draft.kicad_pcb", "sha256": "97acc5f4c712f0be01dbc5d6809a5bd17ecdceb97f3e6a831bef94500117d065"},
+    "schematic-spec": {"path": "scripts/schgen/board_p15_spec.py", "sha256": "c20281447c89f32e4ed7b7bcd86e9b5bc36df7b24fe522f8f2860a07870cd713"},
+    "schematic-generated": {"path": "boards/board-p15/board-p15.kicad_sch", "sha256": "bdb1c38b351471748e4b04c179afa3b2dc902fe3bea6f75ca5a13a318b5273cd"},
+    "nvm-image": {"path": "boards/board-p15/nvm/stusb4500-15v.bin", "sha256": "76622e14862e53cf318b24eb662f7dc9f34d48134867cf954b30c195c26e8eeb"},
+    "nvm-decode": {"path": "boards/board-p15/nvm/stusb4500-15v.json", "sha256": "1734baffec3c356b687cfdb06a87fad5402c18a0fecb3ea7d0d7f1b9f56e945c"},
+    "population-bom": {"path": "manufacturing/releases/corner-support-review/board-p15/bom.csv", "sha256": "23d6e2902307ce3920c405abe3296600610bcd5b54f0cca67ee0a8291ecfd59f"},
+    "population-cpl": {"path": "manufacturing/releases/corner-support-review/board-p15/cpl.csv", "sha256": "a9116d1b9f1d7f092531173a7c8f4d49f4a4c282b9a88f449a89b0da3e030ce6"}
+  },
+  "kicad": {
+    "image": "kicad/kicad@sha256:18693567392b80da435f9fa952ce3a3e534c66eb5a6033f5b9c80aa3b19dd3ec",
+    "version": "10.0.6"
+  },
+  "board": {
+    "name": "P15 r1",
+    "back_silk": ["15 V ONLY", "NO 20 V", "P15 r1", "PROGRAM AT 5 V"],
+    "outline_mm": [27.0, 40.0],
+    "thickness_mm": 1.6,
+    "copper_layers": 2,
+    "coordinates": "KiCad 基板座標。原点は左上、+X は右、+Y は下。単位 mm。",
+    "connectivity": {"nets_including_nc": 26, "unique_ref_pins": 99},
+    "mounts": {
+      "MH1": {"pos": [4.0, 4.0], "drill": 3.2},
+      "MH2": {"pos": [23.0, 4.0], "drill": 3.2},
+      "MH3": {"pos": [12.8, 32.6], "drill": 3.2}
+    },
+    "connectors": {
+      "J1": {
+        "role": "USB-C 電源入力", "footprint": "zudo-pd:USB-C-SMD_10P-P1.00-L6.8-W8.9",
+        "pos": [13.506, 5.0], "rotation": 180.0, "layer": "F.Cu",
+        "pins": {"0": "GND", "1": "GND", "2": "VBUS_IN", "3": "CC1", "4": "CC2", "5": "VBUS_IN", "6": "GND"}
+      },
+      "JOUT1": {
+        "role": "Board L への出力 (1x6、2.54 mm、オス)", "footprint": "zudo-pd:HDR-TH_6P-P2.54-V-M",
+        "pos": [12.9, 37.7], "rotation": 0.0, "layer": "F.Cu",
+        "pins": {"1": "VBUS_OUT", "2": "VBUS_OUT", "3": "ATT", "4": "PDOK", "5": "GND", "6": "GND"}
+      },
+      "J2": {
+        "role": "NVM 書込み用ポゴパッド", "footprint": "zudo-pd:PogoPad_1x04_P2.54mm",
+        "pos": [1.8, 29.8], "rotation": 90.0, "layer": "F.Cu",
+        "pins": {"1": "SCL", "2": "SDA", "3": "GND", "4": "NC"}
+      },
+      "J3": {
+        "role": "測定用ポゴパッド", "footprint": "zudo-pd:PogoPad_1x08_P2.54mm",
+        "pos": [25.2, 27.4], "rotation": 270.0, "layer": "F.Cu",
+        "pins": {"1": "CC1DB", "2": "CC2DB", "3": "VREG_2V7", "4": "VBUS_IN", "5": "GND", "6": "ATT", "7": "PDOK", "8": "VBEN"}
+      }
+    },
+    "not_populated": ["D6", "D7", "R17", "R18"],
+    "bare_pads": ["J2", "J3"]
+  },
+  "mate": {
+    "p15": "JOUT1",
+    "board_l": "J2",
+    "board_l_offset_mm": [16.5, 0.0],
+    "shared_mounts": ["MH1", "MH2"],
+    "p15_only_mount": "MH3",
+    "pins": {
+      "1": ["VBUS_OUT", "VBUS_L"], "2": ["VBUS_OUT", "VBUS_L"], "3": ["ATT", "ATT"],
+      "4": ["PDOK", "PDOK"], "5": ["GND", "GND"], "6": ["GND", "GND"]
+    },
+    "limits": "端子番号、ネット、XY の名目値だけを照合する。キーのないヘッダーのため、向きと挿入深さは実機で確認する。"
+  },
+  "nvm": {
+    "image_role": "nvm-image",
+    "bytes": 40,
+    "decoded": {"SNK_PDO_NUMB": 2, "PDO1": {"V": 5.0, "A": 1.5}, "PDO2": {"V": 15.0, "A": 3.0}, "POWER_ONLY_ABOVE_5V": 1},
+    "write_policy": "Machiya の作業では書込みも変更もしない。"
+  },
+  "service": {
+    "procedure": "https://github.com/Takazudo/zudo-pd/blob/f700caa21759c2ef99a6296e100664f996eb4b43/doc/src/content/docs/architecture/board-p15-programming.md",
+    "before_mating": [
+      "Board L を外したまま、電流制限した 5 V 専用電源で書込み前の NVM を保存する。",
+      "NVM を書き込み、読み戻した後、電源を完全に切って入れ直し、もう一度読み戻す。",
+      "電流制限付きの、20 V も出せる PD 試験電源で無負荷の 15 V 契約を確認する。5 V の間は VBUS_OUT が切れていることも測る。",
+      "P15-NVM-1 から P15-NVM-7 をすべて通した個体だけを Board L に接続する。"
+    ],
+    "conditions": [
+      "RESET は R21 の 0 Ω で GND に固定されている。NVM の再読込みには電源の入れ直しが必要。",
+      "I2C のプルアップは治具側に置く。基板には 100 kΩ のプルダウンだけがある。VREG_2V7 から取らない。",
+      "ATT と PDOK は Low で有効なオープンドレイン。P15 側にプルアップはない。",
+      "シンクスイッチの後段に電圧範囲の監視や eFuse はない。未書込みの個体は 5 V を通すか 20 V を要求するおそれがある。",
+      "P15 は Board L へ流れる電流を制限しない。"
+    ],
+    "unit_tests": {
+      "P15-NVM-1": "NOT RUN", "P15-NVM-2": "NOT RUN", "P15-NVM-3": "NOT RUN", "P15-NVM-4": "NOT RUN",
+      "P15-NVM-5": "NOT RUN", "P15-NVM-6": "NOT RUN", "P15-NVM-7": "NOT RUN"
+    }
+  },
+  "physical": {
+    "unit_identity": "NOT RUN", "incoming_inspection": "NOT RUN", "programmed": "NOT RUN",
+    "seating_with_board_l": "NOT RUN", "powered": "NOT RUN"
+  }
+}
