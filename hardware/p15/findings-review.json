@@ -1,0 +1,482 @@
+{
+  "schema": "zudo-machiya/p15-findings-review/1",
+  "scope": "KiCad 10.0.6 が固定リビジョンの P15 に出した警告を 1 件ずつ確認した記録。explained は原因と影響を説明できるもの、open は製造や実機で確認が残るもの。どちらも製造承認ではない。",
+  "board_sha256": "97acc5f4c712f0be01dbc5d6809a5bd17ecdceb97f3e6a831bef94500117d065",
+  "kicad_version": "10.0.6",
+  "ignored_rules": {
+    "drc": [
+      "duplicate_footprints",
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "drc_stored_fill": [
+      "duplicate_footprints",
+      "footprint_filters_mismatch",
+      "footprint_type_mismatch",
+      "missing_courtyard",
+      "track_not_centered_on_via",
+      "tuning_profile_track_geometries"
+    ],
+    "drc_strict": [],
+    "erc": [
+      "footprint_filter",
+      "four_way_junction",
+      "simulation_model_issue",
+      "single_global_label"
+    ],
+    "erc_strict": []
+  },
+  "groups": [
+    {
+      "id": "erc-pin-type",
+      "reported_by": [
+        "erc",
+        "erc_strict"
+      ],
+      "disposition": "explained",
+      "reason": "U1 と Q1 のシンボルでピン種別が Unspecified のまま残っているため、KiCad が駆動の衝突を判定できない。各接続をネットとピン機能で確かめた。種別が未設定なので、ERC が出力同士の衝突を検出する力はない。",
+      "items": [
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol C30 Pin 2 [2, Passive, Line] | Symbol U1 Pin 23 [VREG_2V7, Unspecified, Line]",
+          "net": "VREG_2V7",
+          "basis": "内部 2.7 V レギュレーター。C30 で受ける。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol C34 Pin 1 [1, Passive, Line] | Symbol U1 Pin 21 [VREG_1V2, Unspecified, Line]",
+          "net": "VREG_1V2",
+          "basis": "内部 1.2 V レギュレーター。C34 で受ける。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol C35 Pin 1 [1, Passive, Line] | Symbol Q1 Pin 1 [G, Unspecified, Line]",
+          "net": "Q1_G",
+          "basis": "Q1 ゲート。R11 が VBUS_IN へ引き上げ、C35 が立上がりを遅らせる。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol D5 Pin 1 [C, Passive, Line] | Symbol Q1 Pin 2 [S, Unspecified, Line]",
+          "net": "VBUS_IN",
+          "basis": "Q1 ソース。VBUS_IN 側。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol D5 Pin 2 [A, Passive, Line] | Symbol U1 Pin 25 [EP, Unspecified, Line]",
+          "net": "GND",
+          "basis": "U1 の 露出パッドを GND に落とす接続。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol D9 Pin 1 [K, Passive, Line] | Symbol U1 Pin 24 [VDD, Unspecified, Line]",
+          "net": "VDD_LOC",
+          "basis": "VDD 電源入力。R29 と R30 を通り、D9 で制限する。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol J1 Pin 3 [A5, Passive, Line] | Symbol U1 Pin 2 [CC1, Unspecified, Line]",
+          "net": "CC1",
+          "basis": "USB-C の CC1。J1 と直結する。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol J1 Pin 4 [B5, Passive, Line] | Symbol U1 Pin 4 [CC2, Unspecified, Line]",
+          "net": "CC2",
+          "basis": "USB-C の CC2。J1 と直結する。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol JOUT1 Pin 1 [1, Passive, Line] | Symbol Q1 Pin 3 [D, Unspecified, Line]",
+          "net": "VBUS_OUT",
+          "basis": "Q1 ドレイン。VBUS_OUT 側。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol JOUT1 Pin 3 [3, Passive, Line] | Symbol U1 Pin 11 [ATTACH, Unspecified, Line]",
+          "net": "ATT",
+          "basis": "Low で有効なオープンドレイン出力。JOUT1.3 へ出る。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol JOUT1 Pin 4 [4, Passive, Line] | Symbol U1 Pin 20 [POWER_OK2, Unspecified, Line]",
+          "net": "PDOK",
+          "basis": "Low で有効なオープンドレイン出力。JOUT1.4 へ出る。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R12 Pin 1 [1, Passive, Line] | Symbol U1 Pin 16 [VBUS_EN_SNK, Unspecified, Line]",
+          "net": "VBEN",
+          "basis": "Low で有効なオープンドレイン出力。R12 を通して Q1 のゲートを引く。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R13 Pin 2 [2, Passive, Line] | Symbol U1 Pin 9 [DISCH, Unspecified, Line]",
+          "net": "DISCH",
+          "basis": "VBUS_OUT の放電。R13 (470 Ω) を通す。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R14 Pin 2 [2, Passive, Line] | Symbol U1 Pin 18 [VBUS_VS_DISCH, Unspecified, Line]",
+          "net": "VBUS_VS_DISCH",
+          "basis": "VBUS の監視と放電。R14 (470 Ω) を通す。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R19 Pin 1 [1, Passive, Line] | Symbol U1 Pin 1 [CC1DB, Unspecified, Line]",
+          "net": "CC1DB",
+          "basis": "給電前でも CC1 に受電側の終端を出すピン。R19 (0 Ω) で CC1 につながる。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R20 Pin 1 [1, Passive, Line] | Symbol U1 Pin 5 [CC2DB, Unspecified, Line]",
+          "net": "CC2DB",
+          "basis": "給電前でも CC2 に受電側の終端を出すピン。R20 (0 Ω) で CC2 につながる。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R21 Pin 1 [1, Passive, Line] | Symbol U1 Pin 6 [RESET, Unspecified, Line]",
+          "net": "RESET",
+          "basis": "High で有効なリセット入力。R21 (0 Ω) で GND に固定する。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R22 Pin 1 [1, Passive, Line] | Symbol U1 Pin 7 [SCL, Unspecified, Line]",
+          "net": "SCL",
+          "basis": "I2C クロック。R22 (100 kΩ) で GND へ落とす。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Passive are connected | Symbol R23 Pin 1 [1, Passive, Line] | Symbol U1 Pin 8 [SDA, Unspecified, Line]",
+          "net": "SDA",
+          "basis": "I2C データ。R23 (100 kΩ) で GND へ落とす。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Unspecified are connected | Symbol U1 Pin 10 [GND, Unspecified, Line] | Symbol U1 Pin 12 [ADDR0, Unspecified, Line]",
+          "net": "GND",
+          "basis": "U1 の GND、ADDR0を GND に落とす接続。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Unspecified are connected | Symbol U1 Pin 12 [ADDR0, Unspecified, Line] | Symbol U1 Pin 25 [EP, Unspecified, Line]",
+          "net": "GND",
+          "basis": "U1 の ADDR0、露出パッドを GND に落とす接続。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Unspecified are connected | Symbol U1 Pin 13 [ADDR1, Unspecified, Line] | Symbol U1 Pin 22 [VSYS, Unspecified, Line]",
+          "net": "GND",
+          "basis": "U1 の ADDR1、VSYS (未使用時は GND)を GND に落とす接続。"
+        },
+        {
+          "finding": "pin_to_pin | Pins of type Unspecified and Unspecified are connected | Symbol U1 Pin 22 [VSYS, Unspecified, Line] | Symbol U1 Pin 25 [EP, Unspecified, Line]",
+          "net": "GND",
+          "basis": "U1 の VSYS (未使用時は GND)、露出パッドを GND に落とす接続。"
+        }
+      ]
+    },
+    {
+      "id": "footprint-differs-from-library",
+      "reported_by": [
+        "drc",
+        "drc_stored_fill",
+        "drc_strict"
+      ],
+      "disposition": "open",
+      "reason": "基板に埋め込まれたフットプリントは、後から更新されたライブラリと一致しない。パッドの位置、形状、穴、層は全件一致し、寸法差は最大 0.005 mm。残りの差は外形線とシルクなどの図形。ライブラリ側の方がコートヤードが大きく、この寸法で見た部品間隔は library_courtyard_overlaps に残す。",
+      "items": [
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C0603' does not match copy in library 'zudo-pd' | Footprint C2",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C0603' does not match copy in library 'zudo-pd' | Footprint C30",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C0603' does not match copy in library 'zudo-pd' | Footprint C34",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C0603' does not match copy in library 'zudo-pd' | Footprint C35",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C0603' does not match copy in library 'zudo-pd' | Footprint C38",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'C1206' does not match copy in library 'zudo-pd' | Footprint C1",
+          "max_pad_size_delta_mm": 0.005
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'HDR-TH_6P-P2.54-V-M' does not match copy in library 'zudo-pd' | Footprint JOUT1",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'PogoPad_1x04_P2.54mm' does not match copy in library 'zudo-pd' | Footprint J2",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'PogoPad_1x08_P2.54mm' does not match copy in library 'zudo-pd' | Footprint J3",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'QFN-24_L4.0-W4.0-P0.50-BL-EP2.8' does not match copy in library 'zudo-pd' | Footprint U1",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R11",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R12",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R13",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R14",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R17",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R18",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R19",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R20",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R21",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R22",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R23",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R29",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'R0603' does not match copy in library 'zudo-pd' | Footprint R30",
+          "max_pad_size_delta_mm": 0.004
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'SOD-123_L2.8-W1.8-LS3.7-RD' does not match copy in library 'zudo-pd' | Footprint D9",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'SOD-523_L1.2-W0.8-LS1.6-RD' does not match copy in library 'zudo-pd' | Footprint D6",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'SOD-523_L1.2-W0.8-LS1.6-RD' does not match copy in library 'zudo-pd' | Footprint D7",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'SOT-23_L2.9-W1.3-P1.90-LS2.4-BR' does not match copy in library 'zudo-pd' | Footprint Q1",
+          "max_pad_size_delta_mm": 0.0
+        },
+        {
+          "finding": "lib_footprint_mismatch | Footprint 'USB-C-SMD_10P-P1.00-L6.8-W8.9' does not match copy in library 'zudo-pd' | Footprint J1",
+          "max_pad_size_delta_mm": 0.0
+        }
+      ]
+    },
+    {
+      "id": "silk-text-outside-board",
+      "reported_by": [
+        "drc",
+        "drc_stored_fill",
+        "drc_strict"
+      ],
+      "disposition": "explained",
+      "reason": "J2 と J3 の「<-- EDGE」は基板外形の外にあり、印刷されない。",
+      "items": [
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J2 (<-- EDGE)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (<-- EDGE)"
+        }
+      ]
+    },
+    {
+      "id": "silk-text-small",
+      "reported_by": [
+        "drc",
+        "drc_stored_fill",
+        "drc_strict"
+      ],
+      "disposition": "open",
+      "reason": "文字の高さが設計ルールの 0.8 mm を下回る。電気的な影響はないが、J2 と J3 の端子名が読みにくいおそれがある。治具を当てるときは印字だけに頼らず、contract.json の端子番号と座標で確かめる。",
+      "items": [
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm) | Reference field of C35"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm) | Reference field of R11"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (ATT)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (CC1D)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (CC2D)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (GND)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (PDOK)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (VBEN)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (VBUS)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm) | Footprint text of J3 (VREG)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm) | Footprint text of J2 (GND)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm) | Footprint text of J2 (NC)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm) | Footprint text of J2 (SCL)"
+        },
+        {
+          "finding": "text_height | Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm) | Footprint text of J2 (SDA)"
+        }
+      ]
+    },
+    {
+      "id": "silk-at-edge",
+      "reported_by": [
+        "drc",
+        "drc_stored_fill",
+        "drc_strict"
+      ],
+      "disposition": "explained",
+      "reason": "J2 と J3 の枠線が基板端に重なり、製造時に欠けることがある。接続には影響しない。",
+      "items": [
+        {
+          "finding": "silk_edge_clearance | Silkscreen clipped by board edge | Rectangle on Edge.Cuts | Segment of J2 on F.Silkscreen"
+        },
+        {
+          "finding": "silk_edge_clearance | Silkscreen clipped by board edge | Rectangle on Edge.Cuts | Segment of J3 on F.Silkscreen"
+        }
+      ]
+    },
+    {
+      "id": "silk-over-pad",
+      "reported_by": [
+        "drc",
+        "drc_stored_fill",
+        "drc_strict"
+      ],
+      "disposition": "explained",
+      "reason": "R12 の部品番号と J1 の丸印がソルダーマスクの開口に重なり、その部分の印字が削られる。銅箔と接続には影響しない。",
+      "items": [
+        {
+          "finding": "silk_over_copper | Silkscreen clipped by solder mask | Circle of J1 on F.Silkscreen | PTH pad 0 [GND] of J1"
+        },
+        {
+          "finding": "silk_over_copper | Silkscreen clipped by solder mask | Pad 2 [GND] of D5 on F.Cu | Reference field of R12"
+        }
+      ]
+    },
+    {
+      "id": "ignored-track-off-via-centre",
+      "reported_by": [
+        "drc_strict"
+      ],
+      "disposition": "explained",
+      "reason": "元の設定では無視される規則。配線の端がビアの中心から 0.028 mm と 0.038 mm ずれているが、半径 0.25 mm の銅箔の中に入り、未接続は 0 件。",
+      "items": [
+        {
+          "finding": "track_not_centered_on_via | Track endpoint not centered on via | Track [CC2DB] on F.Cu, length 1.0578 mm | Via [CC2DB] on F.Cu - B.Cu"
+        },
+        {
+          "finding": "track_not_centered_on_via | Track endpoint not centered on via | Track [VBUS_IN] on B.Cu, length 5.3882 mm | Via [VBUS_IN] on F.Cu - B.Cu"
+        }
+      ]
+    },
+    {
+      "id": "ignored-missing-courtyard",
+      "reported_by": [
+        "drc_strict"
+      ],
+      "disposition": "open",
+      "reason": "元の設定では無視される規則。基板側の J2 と J3 にはコートヤードがなく、DRC は治具と周辺部品の間隔を判定していない。",
+      "items": [
+        {
+          "finding": "missing_courtyard | Footprint has no courtyard defined | Footprint J2"
+        },
+        {
+          "finding": "missing_courtyard | Footprint has no courtyard defined | Footprint J3"
+        }
+      ]
+    },
+    {
+      "id": "ignored-footprint-type",
+      "reported_by": [
+        "drc_strict"
+      ],
+      "disposition": "open",
+      "reason": "元の設定では無視される規則。J1 は SMD として登録されているが、シェルの固定足はスルーホール。実装方法は製造側と確認する。",
+      "items": [
+        {
+          "finding": "footprint_type_mismatch | Footprint component type doesn't match footprint pads (expected 'Through hole'; actual 'SMD') | Footprint J1"
+        }
+      ]
+    },
+    {
+      "id": "parity-mounting-holes",
+      "reported_by": [
+        "drc.parity",
+        "drc_stored_fill.parity",
+        "drc_strict.parity"
+      ],
+      "disposition": "explained",
+      "reason": "取付穴は基板にだけ置かれ、回路図に記号がない。電気的な接続はなく、位置と穴径は contract.json と照合する。",
+      "items": [
+        {
+          "finding": "extra_footprint | Extra footprint | Footprint MH1"
+        },
+        {
+          "finding": "extra_footprint | Extra footprint | Footprint MH2"
+        },
+        {
+          "finding": "extra_footprint | Extra footprint | Footprint MH3"
+        }
+      ]
+    }
+  ],
+  "library_courtyard_overlaps": {
+    "disposition": "open",
+    "reason": "元の DRC は基板に埋め込まれた小さいコートヤードを使うため、重なりを 0 件と報告する。固定リビジョンのライブラリにある大きいコートヤードを同じ位置に置くと、次の組が重なる。パッド間隔は DRC に適合するが、実装機、手はんだ、治具の余裕は製造側と実物で確認する。",
+    "pairs": [
+      "C2-C38",
+      "C30-C38",
+      "C30-D9",
+      "C34-R29",
+      "C34-R30",
+      "C35-R11",
+      "C35-R12",
+      "D5-R12",
+      "D6-R17",
+      "D6-R19",
+      "D9-R29",
+      "D9-R30",
+      "J2-R22",
+      "J3-R11",
+      "R14-R19",
+      "R18-R20",
+      "R21-U1",
+      "R29-R30"
+    ]
+  }
+}
