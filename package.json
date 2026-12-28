@@ -10,7 +10,8 @@
   "scripts": {
     "dev": "pnpm --dir doc dev",
     "build": "zudo-circuit-doc models && zudo-circuit-doc generate && pnpm --dir doc build",
-    "check": "zudo-circuit-doc check && pnpm --dir doc check",
+    "check": "pnpm check:content && zudo-circuit-doc check && pnpm --dir doc check",
+    "check:content": "node --test tests/site/stage.test.mjs && python3 -B -m unittest discover -s tests/site",
     "circuit:check": "zudo-circuit-doc validate",
     "circuit:generate": "zudo-circuit-doc generate",
     "circuit:doctor": "zudo-circuit-doc doctor",

@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 680" width="1160" height="680" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="13"><title id="t">Board L の制御</title><desc id="d">15 V から 3.3 V を作り、マイコンがつまみと温度を読んで PWM を出す回路。</desc><rect width="1160" height="680" fill="#ffffff"/>
+<polyline points="90,110 300,110" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<rect x="52" y="100" width="38" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="71.0" y="114" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">V15</text>
+<circle cx="180" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="180,110 180,122" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 180 140)"><rect x="162" y="132" width="36" height="16" fill="#fff"/><path d="M162 140H176M184 140H198M176 129V151M184 129V151" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="180,158 180,170" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="195" y="137" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C14</text>
+<text x="195" y="152" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">10uF/50V</text>
+<path d="M180 170V175M170 175H190M174 179H186M178 183H182" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<rect x="300" y="70" width="190" height="130" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="395.0" y="90" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U4</text>
+<text x="395.0" y="106" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">AP63203WU-7</text>
+<text x="306" y="114" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">VIN</text>
+<text x="295" y="106" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">3</text>
+<text x="306" y="169" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">EN</text>
+<text x="295" y="161" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">2</text>
+<text x="284" y="185" text-anchor="end" font-size="12" fill="#64748b" font-weight="400">開放で自動起動</text>
+<text x="484" y="122" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">SW</text>
+<text x="495" y="114" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">5</text>
+<text x="484" y="164" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">BST</text>
+<text x="495" y="156" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">6</text>
+<text x="484" y="189" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">FB</text>
+<text x="495" y="181" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">1</text>
+<polyline points="490,118 900,118" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g><rect x="622" y="110" width="36" height="16" fill="#fff"/><path d="M622 118a4.5 5 0 0 1 9 0a4.5 5 0 0 1 9 0a4.5 5 0 0 1 9 0a4.5 5 0 0 1 9 0" fill="none" stroke="#1f2937" stroke-width="1.8"/></g>
+<text x="640" y="88" text-anchor="middle" font-size="13" fill="#1f2937" font-weight="700">L2</text>
+<text x="640" y="103" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">4.7uH</text>
+<circle cx="565" cy="118" r="3.5" fill="#1f2937"/>
+<polyline points="565,118 565,160 490,160" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g><rect x="512" y="152" width="36" height="16" fill="#fff"/><path d="M512 160H526M534 160H548M526 149V171M534 149V171" stroke="#1f2937" stroke-width="1.8"/></g>
+<text x="580" y="150" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C15</text>
+<text x="580" y="165" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100nF/50V</text>
+<polyline points="490,185 690,185 690,118" fill="none" stroke="#334155" stroke-width="1.5"/>
+<circle cx="690" cy="118" r="3.5" fill="#1f2937"/>
+<rect x="900" y="108" width="46" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="923.0" y="122" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">V3P3</text>
+<circle cx="750" cy="118" r="3.5" fill="#1f2937"/>
+<polyline points="750,118 750,130" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 750 148)"><rect x="732" y="140" width="36" height="16" fill="#fff"/><path d="M732 148H746M754 148H768M746 137V159M754 137V159" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="750,166 750,178" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="765" y="145" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C16</text>
+<text x="765" y="160" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">22uF/25V</text>
+<path d="M750 178V183M740 183H760M744 187H756M748 191H752" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<circle cx="835" cy="118" r="3.5" fill="#1f2937"/>
+<polyline points="835,118 835,130" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 835 148)"><rect x="817" y="140" width="36" height="16" fill="#fff"/><path d="M817 148H831M839 148H853M831 137V159M839 137V159" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="835,166 835,178" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="850" y="145" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C17</text>
+<text x="850" y="160" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">22uF/25V</text>
+<path d="M835 178V183M825 183H845M829 187H841M833 191H837" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<rect x="430" y="280" width="260" height="290" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="560.0" y="300" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U3</text>
+<text x="560.0" y="316" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">STM32G031F8P6</text>
+<text x="436" y="374" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">PA0 / ADC_IN0</text>
+<text x="425" y="366" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">7</text>
+<text x="436" y="484" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">PA4 / ADC_IN4</text>
+<text x="425" y="476" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">11</text>
+<text x="436" y="344" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">VDD</text>
+<text x="425" y="336" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">4</text>
+<text x="560" y="555" text-anchor="middle" font-size="11" fill="#64748b" font-weight="400">GND 5</text>
+<polyline points="430,340 400,340" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="354" y="330" width="46" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="377.0" y="344" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">V3P3</text>
+<polyline points="430,370 110,370" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g><rect x="212" y="363" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<text x="230" y="340" text-anchor="middle" font-size="13" fill="#1f2937" font-weight="700">R27</text>
+<text x="230" y="355" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">100R</text>
+<circle cx="290" cy="370" r="3.5" fill="#1f2937"/>
+<polyline points="290,370 290,382" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 290 400)"><rect x="272" y="393" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="290,418 290,430" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="305" y="397" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">R22</text>
+<text x="305" y="412" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100 kΩ</text>
+<path d="M290 430V435M280 435H300M284 439H296M288 443H292" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<circle cx="370" cy="370" r="3.5" fill="#1f2937"/>
+<polyline points="370,370 370,382" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 370 400)"><rect x="352" y="392" width="36" height="16" fill="#fff"/><path d="M352 400H366M374 400H388M366 389V411M374 389V411" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="370,418 370,430" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="385" y="397" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C22</text>
+<text x="385" y="412" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100 nF</text>
+<path d="M370 430V435M360 435H380M364 439H376M368 443H372" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<rect x="20" y="325" width="90" height="90" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="65.0" y="345" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">RV1</text>
+<text x="65.0" y="361" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">10 kΩ</text>
+<text x="65" y="380" text-anchor="middle" font-size="12" fill="#1f2937" font-weight="400">調光つまみ</text>
+<text x="65" y="400" text-anchor="middle" font-size="11" fill="#64748b" font-weight="400">V3P3 と GND</text>
+<polyline points="430,480 400,480 400,520 120,520" fill="none" stroke="#334155" stroke-width="1.5"/>
+<circle cx="120" cy="520" r="3.5" fill="#1f2937"/>
+<polyline points="120,508 120,520" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 120 490)"><rect x="102" y="483" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="120,472 120,460" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="97" y="440" width="46" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="120.0" y="454" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">V3P3</text>
+<text x="135" y="487" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">R26</text>
+<text x="135" y="502" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100 kΩ</text>
+<polyline points="120,520 120,532" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 120 550)"><rect x="102" y="543" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="120,568 120,580" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="135" y="547" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">RT1</text>
+<text x="135" y="562" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">NTC 10k B3380</text>
+<path d="M120 580V585M110 585H130M114 589H126M118 593H122" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<circle cx="260" cy="520" r="3.5" fill="#1f2937"/>
+<polyline points="260,520 260,532" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 260 550)"><rect x="242" y="542" width="36" height="16" fill="#fff"/><path d="M242 550H256M264 550H278M256 539V561M264 539V561" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="260,568 260,580" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="275" y="547" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C24</text>
+<text x="275" y="562" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100 nF</text>
+<path d="M260 580V585M250 585H270M254 589H266M258 593H262" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<text x="684" y="344" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PA6 / TIM3_CH1</text>
+<text x="695" y="336" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">13</text>
+<text x="684" y="384" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PA5</text>
+<text x="695" y="376" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">12</text>
+<text x="684" y="424" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PA7</text>
+<text x="695" y="416" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">14</text>
+<text x="684" y="464" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PA13, PA14</text>
+<text x="695" y="456" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">18, 19</text>
+<text x="684" y="494" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">NRST</text>
+<text x="695" y="486" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">6</text>
+<text x="684" y="534" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PA2, PA3</text>
+<text x="695" y="526" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">9, 10</text>
+<polyline points="690,340 760,340" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="760" y="330" width="70" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="795.0" y="344" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">PWM_DIM</text>
+<text x="850" y="344" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">R20 を通して U2 の CTRL へ</text>
+<polyline points="690,380 760,380" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="760" y="370" width="46" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="783.0" y="384" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">PDOK</text>
+<text x="820" y="384" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">R24 10k で V3P3 へ。J2 の 4 番</text>
+<polyline points="690,420 760,420" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="760" y="410" width="38" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="779.0" y="424" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">ATT</text>
+<text x="812" y="424" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">R25 10k で V3P3 へ。J2 の 3 番</text>
+<polyline points="690,460 960,460" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="690,490 960,490" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="690,530 960,530" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="960" y="440" width="170" height="65" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="1045.0" y="460" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">J3 (SWD)</text>
+<text x="1045.0" y="476" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">有無は要確認</text>
+<rect x="960" y="512" width="170" height="45" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="1045.0" y="532" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">J4 (UART パッド)</text>
+<circle cx="960" cy="250" r="10" fill="#1d4ed8"/>
+<text x="960" y="254.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">1</text>
+<text x="976" y="254" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">PDOK と ATT は配線済み。</text>
+<text x="976" y="270" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">現在のファームウェアは読まない</text>
+<circle cx="30" cy="640" r="10" fill="#1d4ed8"/>
+<text x="30" y="644.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">2</text>
+<text x="46" y="644" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">RT1 は LED の間に置く。LED 温度との関係は未測定。</text>
+<circle cx="560" cy="610" r="10" fill="#1d4ed8"/>
+<text x="560" y="614.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">3</text>
+<text x="576" y="614" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">書込みには V15 が必要。3.3 V は書込み器から供給しない。</text>
+<text x="560" y="650" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">U3 の近くに C18 100nF/50V、C19 1uF/50V、NRST に C20 100nF/50V。</text>
+</svg>

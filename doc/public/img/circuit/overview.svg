@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" width="560" height="560" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="13"><title id="t">Machiya の構成</title><desc id="d">USB-C 電源から P15、Board L を通って LED が光るまでの流れ。つまみと温度センサーはマイコンが読む。</desc><rect width="560" height="560" fill="#ffffff"/>
+<rect x="170.0" y="16" width="220" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="280" y="38" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">USB-C PD 電源</text>
+<text x="280" y="57" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">15 V を出せるもの</text>
+<polyline points="280,68 280,104" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M280 104l-5 -9h10z" fill="#b45309"/>
+<rect x="150.0" y="104" width="260" height="52" rx="6" fill="#fff7ed" stroke="#1f2937" stroke-width="1.5"/>
+<text x="280" y="126" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">P15</text>
+<text x="280" y="145" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">15 V を要求して受ける。変更しない</text>
+<polyline points="280,156 280,204" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M280 204l-5 -9h10z" fill="#b45309"/>
+<text x="288" y="183.0" text-anchor="start" font-size="12" fill="#b45309" font-weight="400">15 V、ATT、PDOK</text>
+<rect x="12" y="188" width="536" height="360" rx="8" fill="none" stroke="#94a3b8" stroke-dasharray="6 4"/>
+<text x="24" y="208" text-anchor="start" font-size="13" fill="#64748b" font-weight="700">Board L</text>
+<rect x="165.0" y="204" width="230" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="280" y="226" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">F1 と SW2</text>
+<text x="280" y="245" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">過電流への備えと電源スイッチ</text>
+<polyline points="280,256 280,278 140,278 140,302" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M140 302l-5 -9h10z" fill="#b45309"/>
+<polyline points="280,256 280,278 420,278 420,302" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M420 302l-5 -9h10z" fill="#b45309"/>
+<rect x="30.0" y="302" width="220" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="140" y="324" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U2 AL8860MP-13</text>
+<text x="140" y="343" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">LED を定電流で駆動</text>
+<rect x="310.0" y="302" width="220" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="420" y="324" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U4 AP63203WU-7</text>
+<text x="420" y="343" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">3.3 V を作る</text>
+<polyline points="470,354 470,392" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M470 392l-5 -9h10z" fill="#b45309"/>
+<text x="478" y="376.0" text-anchor="start" font-size="12" fill="#b45309" font-weight="400">3.3 V</text>
+<rect x="310.0" y="392" width="220" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="420" y="414" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U3 STM32G031F8P6</text>
+<text x="420" y="433" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">明るさを決める</text>
+<polyline points="310,418 215,418 215,354" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M215 354l-5 9h10z" fill="#334155"/>
+<text x="222" y="374" text-anchor="start" font-size="12" fill="#334155" font-weight="400">CTRL (直流)</text>
+<polyline points="90,354 90,484" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<path d="M90 484l-5 -9h10z" fill="#b45309"/>
+<rect x="22.0" y="484" width="176" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="110" y="506" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">LED 24 個</text>
+<text x="110" y="525" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">3 個直列 × 8 列</text>
+<rect x="230.0" y="484" width="160" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="310" y="506" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">RV1 つまみ</text>
+<text x="310" y="525" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">明るさ</text>
+<rect x="400.0" y="484" width="140" height="52" rx="6" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.5"/>
+<text x="470" y="506" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">RT1 温度</text>
+<text x="470" y="525" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">LED の近く</text>
+<polyline points="360,484 360,444" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M360 444l-5 9h10z" fill="#334155"/>
+<polyline points="480,484 480,444" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M480 444l-5 9h10z" fill="#334155"/>
+</svg>

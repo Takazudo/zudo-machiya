@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 660" width="1160" height="660" role="img" aria-labelledby="t d" font-family="system-ui, sans-serif" font-size="13"><title id="t">P15 の電源入力</title><desc id="d">USB-C の VBUS を Q1 で切り替え、15 V 契約の後に JOUT1 へ出す回路。U1 が契約と切替を制御する。</desc><rect width="1160" height="660" fill="#ffffff"/>
+<rect x="20" y="60" width="90" height="240" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="65.0" y="80" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">J1</text>
+<text x="65.0" y="96" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">USB-C</text>
+<text x="104" y="114" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">VBUS</text>
+<text x="115" y="106" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">2, 5</text>
+<text x="104" y="214" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">CC1</text>
+<text x="115" y="206" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">3</text>
+<text x="104" y="244" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">CC2</text>
+<text x="115" y="236" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">4</text>
+<text x="104" y="279" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">GND</text>
+<text x="115" y="271" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">1, 6</text>
+<polyline points="110,275 126,275" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M126 275V280M116 280H136M120 284H132M124 288H128" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<polyline points="110,110 720,110" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<rect x="150" y="68" width="70" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="185.0" y="82" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">VBUS_IN</text>
+<circle cx="200" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="200,110 200,122" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 200 140)"><rect x="182" y="132" width="36" height="16" fill="#fff"/><path d="M182 140H196M204 140H218M196 129V151M204 129V151" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="200,158 200,170" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="215" y="137" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C1</text>
+<text x="215" y="152" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">10uF/50V</text>
+<path d="M200 170V175M190 175H210M194 179H206M198 183H202" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<circle cx="300" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="300,110 300,122" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 300 140)"><rect x="282" y="132" width="36" height="16" fill="#fff"/><path d="M318 140H308L308 131L292 140L308 149V140M288 131H292V149H296M292 140H282" fill="none" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="300,158 300,170" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="315" y="137" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">D5</text>
+<text x="315" y="152" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">SMAJ16A</text>
+<path d="M300 170V175M290 175H310M294 179H306M298 183H302" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<rect x="720" y="80" width="90" height="62" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="765.0" y="100" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">Q1</text>
+<text x="765.0" y="116" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">AO3401A</text>
+<text x="726" y="114" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400"></text>
+<text x="715" y="106" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">S</text>
+<text x="804" y="114" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400"></text>
+<text x="815" y="106" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">D</text>
+<polyline points="810,110 1050,110" fill="none" stroke="#b45309" stroke-width="2.5"/>
+<rect x="850" y="68" width="78" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="889.0" y="82" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">VBUS_OUT</text>
+<rect x="1050" y="60" width="90" height="240" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="1095.0" y="80" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">JOUT1</text>
+<text x="1095.0" y="96" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">Board L へ</text>
+<text x="1056" y="114" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">15 V</text>
+<text x="1045" y="106" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">1, 2</text>
+<text x="1056" y="194" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">ATT</text>
+<text x="1045" y="186" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">3</text>
+<text x="1056" y="224" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">PDOK</text>
+<text x="1045" y="216" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">4</text>
+<text x="1056" y="279" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">GND</text>
+<text x="1045" y="271" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">5, 6</text>
+<polyline points="1050,275 1020,275" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M1020 275V280M1010 280H1030M1014 284H1026M1018 288H1022" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<polyline points="765,142 765,210 575,210" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="772" y="160" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">G</text>
+<circle cx="575" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="575,110 575,130" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="575,130 575,142" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 575 160)"><rect x="557" y="153" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="575,178 575,190" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="560" y="157" text-anchor="end" font-size="13" fill="#1f2937" font-weight="700">R11</text>
+<text x="560" y="172" text-anchor="end" font-size="12" fill="#64748b" font-weight="400">100k</text>
+<polyline points="575,190 575,210" fill="none" stroke="#334155" stroke-width="1.5"/>
+<circle cx="650" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="650,110 650,130" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="650,130 650,142" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 650 160)"><rect x="632" y="152" width="36" height="16" fill="#fff"/><path d="M632 160H646M654 160H668M646 149V171M654 149V171" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="650,178 650,190" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="665" y="157" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C35</text>
+<text x="665" y="172" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">100nF/50V</text>
+<polyline points="650,190 650,210" fill="none" stroke="#334155" stroke-width="1.5"/>
+<circle cx="650" cy="210" r="3.5" fill="#1f2937"/>
+<circle cx="700" cy="210" r="3.5" fill="#1f2937"/>
+<polyline points="700,210 700,240" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="700,240 700,252" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 700 270)"><rect x="682" y="263" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="700,288 700,300" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="715" y="267" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">R12</text>
+<text x="715" y="282" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">150k</text>
+<polyline points="700,300 700,350 640,350" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="400" y="290" width="240" height="290" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="520.0" y="310" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">U1</text>
+<text x="520.0" y="326" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">STUSB4500QTR</text>
+<text x="406" y="354" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">CC1</text>
+<text x="395" y="346" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">2</text>
+<text x="406" y="384" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">CC2</text>
+<text x="395" y="376" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">4</text>
+<text x="406" y="424" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">VDD</text>
+<text x="395" y="416" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">24</text>
+<text x="406" y="474" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">SCL</text>
+<text x="395" y="466" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">7</text>
+<text x="406" y="504" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">SDA</text>
+<text x="395" y="496" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">8</text>
+<text x="406" y="549" text-anchor="start" font-size="12" fill="#1f2937" font-weight="400">RESET</text>
+<text x="395" y="541" text-anchor="end" font-size="10" fill="#64748b" font-weight="400">6</text>
+<text x="634" y="354" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">VBUS_EN_SNK</text>
+<text x="645" y="346" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">16</text>
+<text x="634" y="394" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">ATT</text>
+<text x="645" y="386" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">11</text>
+<text x="634" y="424" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">PDOK</text>
+<text x="645" y="416" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">20</text>
+<text x="634" y="464" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">DISCH</text>
+<text x="645" y="456" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">9</text>
+<text x="634" y="504" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">VREG_1V2</text>
+<text x="645" y="496" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">21</text>
+<text x="634" y="544" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">VREG_2V7</text>
+<text x="645" y="536" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">23</text>
+<polyline points="110,210 160,210 160,350 400,350" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="110,240 145,240 145,380 400,380" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="170" y="324" width="38" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="189.0" y="338" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">CC1</text>
+<rect x="170" y="386" width="38" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="189.0" y="400" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">CC2</text>
+<circle cx="410" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="410,110 410,175" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="410,175 410,187" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 410 205)"><rect x="392" y="198" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="410,223 410,235" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="425" y="202" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">R29</text>
+<text x="425" y="217" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">1k</text>
+<polyline points="410,235 410,262 360,262" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g><rect x="312" y="255" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<text x="330" y="232" text-anchor="middle" font-size="13" fill="#1f2937" font-weight="700">R30</text>
+<text x="330" y="247" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">470R</text>
+<polyline points="360,262 348,262" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="312,262 250,262 250,420 400,420" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="262" y="430" width="70" height="20" rx="3" fill="#ecfdf5" stroke="#047857"/>
+<text x="297.0" y="444" text-anchor="middle" font-size="12" fill="#065f46" font-weight="600">VDD_LOC</text>
+<polyline points="400,470 110,470" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="400,500 110,500" fill="none" stroke="#334155" stroke-width="1.5"/>
+<rect x="20" y="415" width="90" height="115" rx="4" fill="#f1f5f9" stroke="#1f2937" stroke-width="1.8"/>
+<text x="65.0" y="435" text-anchor="middle" font-size="14" fill="#1f2937" font-weight="700">J2</text>
+<text x="65.0" y="451" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">書込み用</text>
+<text x="104" y="474" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">SCL</text>
+<text x="115" y="466" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">1</text>
+<text x="104" y="504" text-anchor="end" font-size="12" fill="#1f2937" font-weight="400">SDA</text>
+<text x="115" y="496" text-anchor="start" font-size="10" fill="#64748b" font-weight="400">2</text>
+<text x="130" y="520" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">R22、R23: 100k で GND へ</text>
+<polyline points="400,545 360,545" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g><rect x="324" y="538" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<text x="342" y="575" text-anchor="middle" font-size="13" fill="#1f2937" font-weight="700">R21</text>
+<text x="342" y="590" text-anchor="middle" font-size="12" fill="#64748b" font-weight="400">0R</text>
+<polyline points="324,545 300,545" fill="none" stroke="#334155" stroke-width="1.5"/>
+<path d="M300 545V550M290 550H310M294 554H306M298 558H302" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<polyline points="640,390 980,390 980,190 1050,190" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="640,420 1000,420 1000,220 1050,220" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="640,460 900,460 900,300" fill="none" stroke="#334155" stroke-width="1.5"/>
+<circle cx="900" cy="110" r="3.5" fill="#1f2937"/>
+<polyline points="900,110 900,240" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="900,240 900,252" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 900 270)"><rect x="882" y="263" width="36" height="14" fill="#fff" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="900,288 900,300" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="915" y="267" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">R13</text>
+<text x="915" y="282" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">470R</text>
+<polyline points="640,500 780,500" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="780,500 780,512" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 780 530)"><rect x="762" y="522" width="36" height="16" fill="#fff"/><path d="M762 530H776M784 530H798M776 519V541M784 519V541" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="780,548 780,560" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="795" y="527" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C34</text>
+<text x="795" y="542" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">1uF/50V</text>
+<path d="M780 560V565M770 565H790M774 569H786M778 573H782" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<polyline points="640,540 690,540" fill="none" stroke="#334155" stroke-width="1.5"/>
+<polyline points="690,540 690,552" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g transform="rotate(90 690 570)"><rect x="672" y="562" width="36" height="16" fill="#fff"/><path d="M672 570H686M694 570H708M686 559V581M694 559V581" stroke="#1f2937" stroke-width="1.8"/></g>
+<polyline points="690,588 690,600" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="705" y="567" text-anchor="start" font-size="13" fill="#1f2937" font-weight="700">C30</text>
+<text x="705" y="582" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">1uF/50V</text>
+<path d="M690 600V605M680 605H700M684 609H696M688 613H692" stroke="#1f2937" stroke-width="1.8" fill="none"/>
+<circle cx="660" cy="40" r="10" fill="#1d4ed8"/>
+<text x="660" y="44.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">1</text>
+<text x="676" y="44" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">15 V 契約の後だけ出力する設定。個体ごとの書込みと確認は NOT RUN</text>
+<circle cx="250" cy="40" r="10" fill="#1d4ed8"/>
+<text x="250" y="44.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">2</text>
+<text x="266" y="44" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">D5 は 16 V の保護。20 V 契約には使えない</text>
+<circle cx="860" cy="540" r="10" fill="#1d4ed8"/>
+<text x="860" y="544.5" text-anchor="middle" font-size="12" fill="#ffffff" font-weight="700">3</text>
+<text x="876" y="544" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">VDD_LOC には D9、C2、C38 がつながる:</text>
+<text x="876" y="560" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">D9 BZT52C18-7-F、C2 100nF/50V、</text>
+<text x="876" y="576" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">C38 1uF/50V</text>
+<text x="876" y="592" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">R14 は VBUS_IN と U1 の 18 番の間</text>
+<text x="876" y="608" text-anchor="start" font-size="12" fill="#1d4ed8" font-weight="400">R19、R20 は CC の測定点につながる 0 Ω</text>
+<text x="20" y="645" text-anchor="start" font-size="12" fill="#64748b" font-weight="400">未実装: D6、D7、R17、R18。J3 は測定用パッド。</text>
+</svg>
