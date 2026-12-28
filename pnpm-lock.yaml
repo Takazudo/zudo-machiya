@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@takazudo/zudo-circuit-doc':
-        specifier: 0.6.0
-        version: 0.6.0(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))
+        specifier: 0.7.1
+        version: 0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))
 
   doc:
     dependencies:
@@ -24,8 +24,8 @@ importers:
         specifier: 10.2.0
         version: 10.2.0(@takazudo/zfb@10.2.0)
       '@takazudo/zudo-circuit-doc':
-        specifier: 0.6.0
-        version: 0.6.0(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))
+        specifier: 0.7.1
+        version: 0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))
       '@takazudo/zudo-doc':
         specifier: 19.3.1
         version: 19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7)
@@ -399,13 +399,13 @@ packages:
     engines: {node: '>=24.0.0', pnpm: '>=10.0.0'}
     hasBin: true
 
-  '@takazudo/zudo-circuit-doc@0.6.0':
-    resolution: {integrity: sha512-FZhnw8CTgD+V6DyDK+BBvjFLyp9qgpmJLx5XtWgUh7NwYWLHsUli6J9a2nx8qMeWP5oxj3j6noZi9zmNKJQyVg==}
+  '@takazudo/zudo-circuit-doc@0.7.1':
+    resolution: {integrity: sha512-rE5D2NeBNw12EbqnezJIeGaiX6beQhlm+6olrLKgtzaaAtLNsdjzA6rMsppGJnvw/gnnbTm+CHSWrQDifCqfeQ==}
     engines: {node: '>=26.15.0'}
     hasBin: true
     peerDependencies:
-      '@takazudo/zfb': ^10.0.1
-      '@takazudo/zudo-doc': ^19.1.1
+      '@takazudo/zfb': ^10.2.0
+      '@takazudo/zudo-doc': ^19.3.1
 
   '@takazudo/zudo-doc-history-server@19.3.1':
     resolution: {integrity: sha512-TCvP+/JkpUmCEvQQlaONyHf1S/4IfomnRf7Lzz4U3EDn0szQZdC0h+QWl7q4O0Yy8oLVTcAYTzb9/CYoxKPQfw==}
@@ -442,6 +442,15 @@ packages:
 
   '@takazudo/zudo-icons@0.2.0':
     resolution: {integrity: sha512-i1q3yg1Qcr7fP7Rew+hSs72PgoDal5JNplATv91sfDtw5UpLxRwAeCpuBTOB6QWWt6l2pNQRPH4MDMylDASpow==}
+
+  '@takazudo/zudo-model-stage@0.2.0':
+    resolution: {integrity: sha512-3lU2MzD6HqmaiuvPSTrO1WE9hRvPEfFYOHyK5llPzUnP/cNAxoihaVljk8CX3GyXVgBw8Nb74wnJkg87p1JGUw==}
+    engines: {node: '>=26.15.0'}
+    peerDependencies:
+      '@takazudo/zfb': ^10.2.0
+    peerDependenciesMeta:
+      '@takazudo/zfb':
+        optional: true
 
   '@types/debug@4.1.13':
     resolution: {integrity: sha512-KSVgmQmzMwPlmtljOomayoR89W4FynCAi3E8PPs7vmDVPe84hT+vGPKkJfThkmXs0x0jAaa9U8uW8bbfyS2fWw==}
@@ -1128,10 +1137,11 @@ snapshots:
       '@takazudo/zfb-linux-x64-gnu': 10.2.0
       '@takazudo/zfb-win32-x64-msvc': 10.2.0
 
-  '@takazudo/zudo-circuit-doc@0.6.0(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))':
+  '@takazudo/zudo-circuit-doc@0.7.1(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc@19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7))':
     dependencies:
       '@takazudo/zfb': 10.2.0
       '@takazudo/zudo-doc': 19.3.1(@takazudo/zfb-md-wasm@10.2.0)(@takazudo/zfb-runtime@10.2.0(@takazudo/zfb@10.2.0))(@takazudo/zfb@10.2.0)(@takazudo/zudo-doc-history-server@19.3.1)(@types/node@26.6.12)(diff@10.0.1)(zod@4.6.7)
+      '@takazudo/zudo-model-stage': 0.2.0(@takazudo/zfb@10.2.0)
       mdast-util-gfm-table: 2.0.0
       mdast-util-mdx: 3.0.0
       mdast-util-to-markdown: 2.1.2
@@ -1166,6 +1176,12 @@ snapshots:
       - '@types/node'
 
   '@takazudo/zudo-icons@0.2.0': {}
+
+  '@takazudo/zudo-model-stage@0.2.0(@takazudo/zfb@10.2.0)':
+    dependencies:
+      three: 0.187.0
+    optionalDependencies:
+      '@takazudo/zfb': 10.2.0
 
   '@types/debug@4.1.13':
     dependencies:
@@ -1398,7 +1414,7 @@ snapshots:
       devlop: 1.1.0
       markdown-table: 3.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1421,7 +1437,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1434,7 +1450,7 @@ snapshots:
       ccount: 2.0.1
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
       parse-entities: 4.0.2
       stringify-entities: 4.0.5
       unist-util-stringify-position: 4.0.0
@@ -1448,7 +1464,7 @@ snapshots:
       mdast-util-mdx-expression: 2.0.1
       mdast-util-mdx-jsx: 3.2.2
       mdast-util-mdxjs-esm: 2.0.1
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 
@@ -1459,7 +1475,7 @@ snapshots:
       '@types/mdast': 4.0.4
       devlop: 1.1.0
       mdast-util-from-markdown: 2.1.0
-      mdast-util-to-markdown: 2.1.2
+      mdast-util-to-markdown: 2.2.6
     transitivePeerDependencies:
       - supports-color
 

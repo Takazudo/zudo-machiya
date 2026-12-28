@@ -54,8 +54,11 @@ Initialized with create-zudo-circuit-doc@0.2.4 (the CLI declares Node 24).
 Reconciled the host and workflow with Takazudo/zudo-circuit-doc
 `packages/create-zudo-circuit-doc/templates/default` at
 `c08bde2b00303d17c737756ecabd0198503d4b00` (MIT).
-Root and doc pin released 0.6.0, whose peers are ZFB ^10.0.1 and
-zudo-doc ^19.1.1. This release uses three 0.187.0 directly.
-The 0.7.0 release at `12c1f4194cc9d9d21de4b62ff8ebc94e04bbb209`
-changes the template runtime ranges and introduces a dependency on
-zudo-model-stage ^0.2.0. Adoption requires separate review.
+Root and doc pin released 0.7.1 (npm, MIT), whose peers are ZFB ^10.2.0 and
+zudo-doc ^19.3.1. Both were already installed for 0.6.0, so 0.7.1 changes no
+other pin. It resolves three 0.187.0 and `@takazudo/zudo-model-stage` 0.2.0,
+which provides `ModelStage`.
+
+The template at `1a1fa15921cb7e6af1da392a58ef82775b356af1` was compared again on
+2026-12-28. Apart from the runtime version, only the project name, title and
+favicon differ, so no scaffold file was refreshed.
