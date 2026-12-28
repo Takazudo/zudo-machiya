@@ -1,0 +1,6 @@
+# Separate from the site's workspace, so the job that holds the token installs only Wrangler.
+packages: ["."]
+allowBuilds:
+  esbuild: false
+  sharp: false
+  workerd: false

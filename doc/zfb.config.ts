@@ -11,6 +11,10 @@ const site = zudoDoc({
   // in the package are root-absolute) — this already is the default, kept
   // explicit so it is never accidentally changed.
   base: "/",
+  // Canonical origin. No sitemap: `zudo-circuit-doc scan` rejects a populated one.
+  siteUrl: "https://zudo-machiya.zudolab.dev",
+  // Pages are <path>/index.html, which Cloudflare serves at the trailing-slash URL.
+  trailingSlash: true,
   // ADR-020: templates set the locale explicitly.
   defaultLocale: "ja",
   // Graphite is zudo-doc's default look; the allowlist keeps the other packs out of the build.

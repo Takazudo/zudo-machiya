@@ -13,6 +13,7 @@ C Panorama ランプの回路、基板、ファームウェア、筐体、設計
 | [firmware/board-l](firmware/board-l/README.md) | Board L のファームウェア。未書込み |
 | [mechanical](mechanical/README.md) | 筐体と基板の適合 |
 | [doc](doc/src/content/docs/project/index.mdx) | 日本語の設計ドキュメント。まず[概要](doc/src/content/docs/project/index.mdx)と[次の作業](doc/src/content/docs/project/next-actions.mdx)へ |
+| [tools/deploy](tools/deploy/README.md) | サイトの公開前の検査、公開の条件、元に戻す手順 |
 | [circuit/WORKFLOW.md](circuit/WORKFLOW.md) | 根拠と文書を変更するときの手順 |
 
 ## ドキュメントを作る
