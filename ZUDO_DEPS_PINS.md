@@ -44,7 +44,7 @@ Updated by `/dev-bump-zudo-deps` on every sync — keep `pinned:` accurate.
 - updated: 2026-12-26
 - sync: bump `doc/package.json` (registry dep edit), not a file sync
 - notes: keep the three engine packages aligned. zudo-doc/history-server/create-zudo-doc are
-  each published at 19.3.1. Starter source peers are ^19.3.1 / ^10.2.0; integration requires strict packed-consumer
+  each published at 19.3.1. Runtime peers are ^19.3.1 / ^10.2.0; integration requires strict packed-consumer
   registration, unchanged LED publication scans and browser checks. Node 26 LTS
   (>=26.15.0) is required by zudo-doc 19; keep pnpm 11.5.2; the doc host pins TypeScript ^7.0.2 as create-zudo-doc 19 generates.
 
@@ -59,6 +59,19 @@ zudo-doc ^19.3.1. Both were already installed for 0.6.0, so 0.7.1 changes no
 other pin. It resolves three 0.187.0 and `@takazudo/zudo-model-stage` 0.2.0,
 which provides `ModelStage`.
 
-The template at `1a1fa15921cb7e6af1da392a58ef82775b356af1` was compared again on
-2026-12-28. Apart from the runtime version, only the project name, title and
-favicon differ, so no scaffold file was refreshed.
+Between that revision and `1a1fa15921cb7e6af1da392a58ef82775b356af1`, the only
+upstream template change is the runtime range, `^0.6.0` to `^0.7.1`, in its two
+`package.json` files. This repository pins 0.7.1 exactly. No scaffold file needs
+a refresh.
+
+Compared with the template at `1a1fa15` on 2026-12-28, outside the board,
+firmware, chassis and test directories, these files differ on purpose:
+
+- project name and title: `package.json`, `doc/package.json`,
+  `circuit.config.ts`, `doc/zfb.config.ts`
+- favicons: `doc/public/favicon*`
+- project text: `README.md`, `project/index.mdx`, `project/next-actions.mdx`,
+  `architecture/index.mdx` and `architecture/overview.mdx` under
+  `doc/src/content/docs/`, and this section
+- only here: `.github/`, `LICENSE.starter`, `pnpm-lock.yaml`; the template's
+  `_gitignore` is `.gitignore` here
