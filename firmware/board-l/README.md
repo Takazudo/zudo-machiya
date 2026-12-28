@@ -1,5 +1,11 @@
 # Board L firmware source (V72 import) and build-only target skeleton
 
+> **Note for this repository.** The text below is the upstream document from `zudo-pd`.
+> Statements about CI describe upstream: **no CI here runs the host tests or the target
+> build.** Run [`tests/board-l/firmware.sh`](../../tests/board-l/README.md) instead. The
+> bring-up firmware and the other upstream paths mentioned below were not ported; see the
+> [hardware README](../../hardware/board-l/README.md#not-ported).
+
 This directory holds the **unchanged** V72 portable C sources for the Board L STM32G031F8P6
 lamp controller: 64 files in `src/`. They are imported for review and continuation.
 

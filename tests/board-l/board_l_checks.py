@@ -117,6 +117,16 @@ def copper_digest(tree):
     return result
 
 
+def is_zero_length(item):
+    return atom(item[0]) == 'fp_line' and find_all(item, 'start')[0][1:] == find_all(item, 'end')[0][1:]
+
+
+def graphics_digest(footprint, skip_zero_length=False):
+    items = [i for i in footprint if isinstance(i, list) and atom(i[0]).startswith('fp_')
+             and not (skip_zero_length and is_zero_length(i))]
+    return hashlib.sha256(json.dumps(items, separators=(',', ':')).encode()).hexdigest()
+
+
 def check_against_order(tree, by_ref, order):
     problems = []
     for kind, value in copper_digest(tree).items():
@@ -136,6 +146,9 @@ def check_against_order(tree, by_ref, order):
             problems.append(f'{ref}: footprint changed')
         if sorted(map(list, pads(node))) != old['pads']:
             problems.append(f'{ref}: pad mapping changed')
+        # The ordered copy dropped SW2's zero-length silkscreen line; the source still has it.
+        if graphics_digest(node, skip_zero_length=ref == 'SW2') != old['graphics_sha256']:
+            problems.append(f'{ref}: footprint graphics changed')
     return problems
 
 
@@ -193,6 +206,8 @@ def check_manifest(manifest, root=ROOT):
         elif entry['status'] == 'modified':
             if sha256(path) == entry['upstream_sha256']:
                 problems.append(f'{entry["path"]}: marked modified but equals upstream')
+            if sha256(path) != entry.get('sha256'):
+                problems.append(f'{entry["path"]}: differs from the recorded modification')
             if not entry.get('change'):
                 problems.append(f'{entry["path"]}: modification has no reason')
     local = set(manifest['local_files'])

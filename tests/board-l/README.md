@@ -2,7 +2,7 @@
 
 | Command, from the repository root | Needs | Covers |
 | --- | --- | --- |
-| `python3 -B -W ignore::ResourceWarning -m unittest discover -s tests/board-l` | Python 3 | Port hashes, order codes, DNP, pads, nets, NC, copper and placement against the ordered board, BOM/CPL, schematic regeneration, firmware pin map, CTRL ceiling, and a negative case for each kind of check |
+| `python3 -B -W ignore::ResourceWarning -m unittest discover -s tests/board-l` | Python 3 | Port hashes, order codes, DNP, pads, nets, NC, copper, footprint graphics and placement against the ordered board, BOM/CPL, schematic regeneration, firmware pin map, CTRL ceiling, and a negative case for each kind of check |
 | `tests/board-l/native/run.sh [report-dir]` | Docker | KiCad 10.0.6 ERC, DRC with refilled zones, schematic parity, netlist against the spec, and PCB pads against the schematic netlist |
 | `tests/board-l/firmware.sh` | C compiler, `arm-none-eabi-gcc` 13.2.1 | Host tests, 12 injected faults, 33 cross-compiled units, incremental build, and a build-only image |
 
@@ -26,7 +26,9 @@ The check fails on any new or vanished finding, not on a changed count.
 | Strict DRC only: J4 and TP1 have no courtyard; one BST track ends 0.096 mm off its via centre | 3 |
 
 The silkscreen warnings are real: several reference texts will be hard to read on the board. They
-were left alone to keep the artwork equal to the ordered board.
+were left alone to avoid changing artwork in a port. Footprint graphics equal the ordered board
+except for one zero-length SW2 line, described in the
+[hardware README](../../hardware/board-l/README.md#compared-with-the-boards-ordered-on-2026-09-19).
 
 ## Firmware
 

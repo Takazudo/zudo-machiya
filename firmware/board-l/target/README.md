@@ -1,5 +1,10 @@
 # Board L target skeleton (STM32G031F8P6): builds, NEVER flashed
 
+> **Note for this repository.** The text below is the upstream document from `zudo-pd`.
+> `.github/workflows/firmware-host-tests.yml` does not exist here, and **no CI here runs the
+> host tests, the target build or `check-incremental`.** Run
+> [`tests/board-l/firmware.sh`](../../../tests/board-l/README.md) instead.
+
 This is a minimal target layer on top of the unchanged V72 import in `../src/`.
 
 - The V72 `lamp_app` drives CTRL through `lamp_target.c`, an off-by-default adapter.

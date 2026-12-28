@@ -43,7 +43,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "f40bddff55eea5eb4ee6800ca9a2fd74149b783fe6209e888cb509c6b1a84439"
   },
   "C11": {
    "footprint": "zudo-led-lamp:C1206",
@@ -51,7 +52,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "b1bbdf10ee6b7a25ab1dfc46ed281cef5803411f7b7aee7abf93578104952720"
   },
   "C12": {
    "footprint": "zudo-led-lamp:C1206",
@@ -59,7 +61,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "1e98844734d5225ce07e23d8dd0dc943e2e656614f70590c61890d60d4c05472"
   },
   "C13": {
    "footprint": "zudo-led-lamp:C0603",
@@ -67,7 +70,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "88a528aff3cd6603ec024c9388dcf390c7158df3494a3df88fea49132aa2573f"
   },
   "C14": {
    "footprint": "zudo-led-lamp:C1206",
@@ -75,7 +79,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "599bd3a967f410f311933f94501534dcfa01650da603912bb466a5d47af98347"
   },
   "C15": {
    "footprint": "zudo-led-lamp:C0603",
@@ -83,7 +88,8 @@
    "pads": [
     ["1", "SW_LOGIC"],
     ["2", "BST"]
-   ]
+   ],
+   "graphics_sha256": "c5a607a1eaa855abb6e57f3d625497de0a31ae7c459fc694cbfa0c591c8cead8"
   },
   "C16": {
    "footprint": "zudo-led-lamp:C0805",
@@ -91,7 +97,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "bbaca4f8d3b3a2fa4164507e0dda91f4a90d93c39f5a441bdada4ce4bf463218"
   },
   "C17": {
    "footprint": "zudo-led-lamp:C0805",
@@ -99,7 +106,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "e54c15984c6c34db6bac63003a7ad8016abc663192684a43702575403ca292cd"
   },
   "C18": {
    "footprint": "zudo-led-lamp:C0603",
@@ -107,7 +115,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "3f987d08c45aae4cd391db893e5ad9d64ff4953b73dd2931307995a5d508131a"
   },
   "C19": {
    "footprint": "zudo-led-lamp:C0603",
@@ -115,7 +124,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "c20b2ee23c2498ddd41ca969e397d3e1cde6b6d72c25b0168db10e309d44b6bc"
   },
   "C20": {
    "footprint": "zudo-led-lamp:C0603",
@@ -123,7 +133,8 @@
    "pads": [
     ["1", "NRST"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "144c26c6c35fba4289da24ce61f12692e7069118a323ee87453b721333fb841a"
   },
   "C21": {
    "footprint": "zudo-led-lamp:C0603",
@@ -131,7 +142,8 @@
    "pads": [
     ["1", "CTRL"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "fe97a8c7361823190a75619ca0250edc35edb7955ed474eaae6ca13c1449cee1"
   },
   "C22": {
    "footprint": "zudo-led-lamp:C0603",
@@ -139,7 +151,8 @@
    "pads": [
     ["1", "BRIGHT_ADC"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "93d193cd4d1232e4e8c331582caf053425e7bb6b3f1e6b42803e2be8c71ae16d"
   },
   "C24": {
    "footprint": "zudo-led-lamp:C0603",
@@ -147,7 +160,8 @@
    "pads": [
     ["1", "NTC_SENSE"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "134315a317d3209b6f65b1b853346e770d83d6dc08e38d2da2f3721a07b24fc4"
   },
   "D10": {
    "footprint": "zudo-led-lamp:SMA_L4.2-W2.6-LS5.3-RD",
@@ -155,7 +169,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "9c1910825be4a9d9eada0ecc9efaa968f98d718e955f377ee871a056e335d01d"
   },
   "D11": {
    "footprint": "zudo-led-lamp:SMA_L4.3-W2.6-LS5.0-FD",
@@ -163,7 +178,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "V15"]
-   ]
+   ],
+   "graphics_sha256": "9d6f622958cdf33a741e13134ac2394bd8a0817e84d137fcee90501115576173"
   },
   "F1": {
    "footprint": "zudo-led-lamp:F1206",
@@ -171,7 +187,8 @@
    "pads": [
     ["1", "VBUS_L"],
     ["2", "V15_FUSED"]
-   ]
+   ],
+   "graphics_sha256": "f61440c023d0b8e3ed604f0438e7bf935423e0ab550e00ed41504ae25051f175"
   },
   "J2": {
    "footprint": "zudo-led-lamp:HDR-TH_6P-P2.54-V-F",
@@ -183,7 +200,8 @@
     ["4", "PDOK"],
     ["5", "GND"],
     ["6", "GND"]
-   ]
+   ],
+   "graphics_sha256": "a219eddb8399a7961fae6223e7c3b5b1080e0f05101cb7c5208e12dff5614010"
   },
   "J3": {
    "footprint": "zudo-led-lamp:HDR-TH_5P-P2.54-V-M",
@@ -194,7 +212,8 @@
     ["3", "NRST"],
     ["4", "V3P3"],
     ["5", "GND"]
-   ]
+   ],
+   "graphics_sha256": "d8a9e4cde80991b8315ecbced9caf11defd9b281920b0b50ee938621b94ad2e6"
   },
   "J4": {
    "footprint": "zudo-led-lamp:PogoPad_1x03_P2.54mm",
@@ -203,7 +222,8 @@
     ["1", "UART_TX"],
     ["2", "UART_RX"],
     ["3", "GND"]
-   ]
+   ],
+   "graphics_sha256": "26af2c5a14f50e30e4688852037ed2f3e4f77010f603fdb254ea558c89923712"
   },
   "L1": {
    "footprint": "zudo-led-lamp:IND-SMD_L7.0-W6.6_FXL0630",
@@ -211,7 +231,8 @@
    "pads": [
     ["1", "SET"],
     ["2", "LED_P"]
-   ]
+   ],
+   "graphics_sha256": "3fe9bd0d92a1246a14202c77832b1bd4ebe5d7539cb2667fd05417244be9d685"
   },
   "L2": {
    "footprint": "zudo-led-lamp:IND-SMD_L4.0-W4.0_FNR40XXS",
@@ -219,7 +240,8 @@
    "pads": [
     ["1", "SW_LOGIC"],
     ["2", "V3P3"]
-   ]
+   ],
+   "graphics_sha256": "d4ec7527e804704322ae1a38bb54b9da175df5cb64514a9140cd205f359e1fb0"
   },
   "LED1": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -227,7 +249,8 @@
    "pads": [
     ["1", "LED_S1_M1"],
     ["2", "LED_S1_A"]
-   ]
+   ],
+   "graphics_sha256": "07ce824b0c79953824e68074593415c56e751a8cc7b6c2b7436790963cf79994"
   },
   "LED10": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -235,7 +258,8 @@
    "pads": [
     ["1", "LED_S4_M1"],
     ["2", "LED_S4_A"]
-   ]
+   ],
+   "graphics_sha256": "155a4dbe574912158a0a7cbb2c81e279dd52970f17ac1dd39c87971f0a4f6492"
   },
   "LED11": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -243,7 +267,8 @@
    "pads": [
     ["1", "LED_S4_M2"],
     ["2", "LED_S4_M1"]
-   ]
+   ],
+   "graphics_sha256": "5f8d87cbc27fd9584312cffec52ba58e42cbc8d640cd2dfd0be573ad94f1bc8a"
   },
   "LED12": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -251,7 +276,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S4_M2"]
-   ]
+   ],
+   "graphics_sha256": "549c567c63fcacfbe7b00745b7c0c4c4ea9668ad787ce663b317fce0d1306a23"
   },
   "LED13": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -259,7 +285,8 @@
    "pads": [
     ["1", "LED_S5_M1"],
     ["2", "LED_S5_A"]
-   ]
+   ],
+   "graphics_sha256": "8bdca9b92eed36f3ffc1b1917692f4bf17275006aad9c1062fccc412c9f80628"
   },
   "LED14": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -267,7 +294,8 @@
    "pads": [
     ["1", "LED_S5_M2"],
     ["2", "LED_S5_M1"]
-   ]
+   ],
+   "graphics_sha256": "70c5da8aaebbe84de5b9adf04b21444f0167c1eb082f3c46fa318eda891ad46c"
   },
   "LED15": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -275,7 +303,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S5_M2"]
-   ]
+   ],
+   "graphics_sha256": "8626ed92f1490c7c2e3e2908ff8f5cee08c1f3360dadf154514654b56dc4ad0e"
   },
   "LED16": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -283,7 +312,8 @@
    "pads": [
     ["1", "LED_S6_M1"],
     ["2", "LED_S6_A"]
-   ]
+   ],
+   "graphics_sha256": "f89fcf6ca691b17cf6081e6855ead7c8f97b26383e2add07ccadafb6828121ce"
   },
   "LED17": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -291,7 +321,8 @@
    "pads": [
     ["1", "LED_S6_M2"],
     ["2", "LED_S6_M1"]
-   ]
+   ],
+   "graphics_sha256": "db8ea0298d2348437079420f524ceb88d666e4d6eb790cebd40740c08e635d6c"
   },
   "LED18": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -299,7 +330,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S6_M2"]
-   ]
+   ],
+   "graphics_sha256": "8c54194ea627cad74344ac5e1832082c39863538ba9bfd3805f4a376b1033221"
   },
   "LED19": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -307,7 +339,8 @@
    "pads": [
     ["1", "LED_S7_M1"],
     ["2", "LED_S7_A"]
-   ]
+   ],
+   "graphics_sha256": "597c89750f3fd57f8fd07959c8c2be8598ebd24d25ffd6fa9e928bdca4776c56"
   },
   "LED2": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -315,7 +348,8 @@
    "pads": [
     ["1", "LED_S1_M2"],
     ["2", "LED_S1_M1"]
-   ]
+   ],
+   "graphics_sha256": "8b2beb51abad5fa8b5fa6b9007bae6f13ca21766ec5e8ca3bb3d65ef9f7fcd54"
   },
   "LED20": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -323,7 +357,8 @@
    "pads": [
     ["1", "LED_S7_M2"],
     ["2", "LED_S7_M1"]
-   ]
+   ],
+   "graphics_sha256": "f2bf832994796381267c0cf0a9b917b50f42d367b37da17485b59feb01b29924"
   },
   "LED21": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -331,7 +366,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S7_M2"]
-   ]
+   ],
+   "graphics_sha256": "1c90a55d5b79f70c15d0a41f344692d95793e51cd78264c9c8db68e438ac0f46"
   },
   "LED22": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -339,7 +375,8 @@
    "pads": [
     ["1", "LED_S8_M1"],
     ["2", "LED_S8_A"]
-   ]
+   ],
+   "graphics_sha256": "d261673c9769265d6934c3fa7c76e93ee4c9a7735940cc8aaa5d73a5da0c2117"
   },
   "LED23": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -347,7 +384,8 @@
    "pads": [
     ["1", "LED_S8_M2"],
     ["2", "LED_S8_M1"]
-   ]
+   ],
+   "graphics_sha256": "6b659eb75281f0e14b4674de64fc41c42d91b0e1a28abb6414fd615d0aaf79b8"
   },
   "LED24": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -355,7 +393,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S8_M2"]
-   ]
+   ],
+   "graphics_sha256": "e6dbee6690264387c98ad5f1450b8e3d1e2e25e75367f6ecdd264fb2c1f16e27"
   },
   "LED3": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -363,7 +402,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S1_M2"]
-   ]
+   ],
+   "graphics_sha256": "35416398cf6598cbcc3cc2ae784f61cfb5b271a4b1ee99792a5a2defc8120689"
   },
   "LED4": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -371,7 +411,8 @@
    "pads": [
     ["1", "LED_S2_M1"],
     ["2", "LED_S2_A"]
-   ]
+   ],
+   "graphics_sha256": "af25d383e0fde534aa758d32f401a35a37f1c02dd60761a180b515f9c2fa818f"
   },
   "LED5": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -379,7 +420,8 @@
    "pads": [
     ["1", "LED_S2_M2"],
     ["2", "LED_S2_M1"]
-   ]
+   ],
+   "graphics_sha256": "cb029819857a5a12accad0204fbd65461821184082bc8dc9f65446acb4db197d"
   },
   "LED6": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -387,7 +429,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S2_M2"]
-   ]
+   ],
+   "graphics_sha256": "dae7e91e65b22f518591f1e70b548da99ca12d9d085b9dc92e102259d222680c"
   },
   "LED7": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -395,7 +438,8 @@
    "pads": [
     ["1", "LED_S3_M1"],
     ["2", "LED_S3_A"]
-   ]
+   ],
+   "graphics_sha256": "c0dca8ba155728265ad92f67e4916b8b041caf6dabeddaf436f24bbb7d911437"
   },
   "LED8": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -403,7 +447,8 @@
    "pads": [
     ["1", "LED_S3_M2"],
     ["2", "LED_S3_M1"]
-   ]
+   ],
+   "graphics_sha256": "e9e76d07eba824c7b7a98a7b133934c86fc4e8c22754e2a750770efe6617901b"
   },
   "LED9": {
    "footprint": "zudo-led-lamp:LED-SMD_L3.3-W2.8-RD",
@@ -411,7 +456,8 @@
    "pads": [
     ["1", "LED_N"],
     ["2", "LED_S3_M2"]
-   ]
+   ],
+   "graphics_sha256": "35f7ac5a20c6bdcabbc4886178a1fb095de18789b2aef8df22213108f6b4fd3b"
   },
   "R20": {
    "footprint": "zudo-led-lamp:R0805",
@@ -419,7 +465,8 @@
    "pads": [
     ["1", "PWM_DIM"],
     ["2", "CTRL"]
-   ]
+   ],
+   "graphics_sha256": "44c109cb9ab19518cfb793164cc99be0f8b99d43e6e1e584990b0db5a761a646"
   },
   "R21": {
    "footprint": "zudo-led-lamp:R0603",
@@ -427,7 +474,8 @@
    "pads": [
     ["1", "CTRL"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "0778469774991c335f63745b3b8521b1e6363ae0d30146c8ced4ce6b151ca956"
   },
   "R22": {
    "footprint": "zudo-led-lamp:R0603",
@@ -435,7 +483,8 @@
    "pads": [
     ["1", "BRIGHT_ADC"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "0623c593b9940248a9bebfea7ee65af43ca3546dc3f81c7772f2481459dbb955"
   },
   "R24": {
    "footprint": "zudo-led-lamp:R0805",
@@ -443,7 +492,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "PDOK"]
-   ]
+   ],
+   "graphics_sha256": "22147b930f587b51ee1c7025e053ace39ba910905462f2efd5ba2fd4f0e6efd1"
   },
   "R25": {
    "footprint": "zudo-led-lamp:R0805",
@@ -451,7 +501,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "ATT"]
-   ]
+   ],
+   "graphics_sha256": "3596163f31f049316fe77a042238d512af948e8c832833230506d14c26c1a3df"
   },
   "R26": {
    "footprint": "zudo-led-lamp:R0603",
@@ -459,7 +510,8 @@
    "pads": [
     ["1", "V3P3"],
     ["2", "NTC_SENSE"]
-   ]
+   ],
+   "graphics_sha256": "8c61199f2cd62d05e91f902a4c4a283a7e1666ca1c1e034d85802ae23988f79e"
   },
   "R27": {
    "footprint": "zudo-led-lamp:R0603",
@@ -467,7 +519,8 @@
    "pads": [
     ["1", "BRIGHT_WIPER"],
     ["2", "BRIGHT_ADC"]
-   ]
+   ],
+   "graphics_sha256": "ef8ce07b359a6ce9509d94e34504a471c7c73fcd5cca60a8afb1723df6c4b7a2"
   },
   "R30": {
    "footprint": "zudo-led-lamp:R2512",
@@ -475,7 +528,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S1_A"]
-   ]
+   ],
+   "graphics_sha256": "8ca237655c181686eea3fcc174074fedbec4012421d30f3a47398d589f0377e4"
   },
   "R31": {
    "footprint": "zudo-led-lamp:R2512",
@@ -483,7 +537,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S2_A"]
-   ]
+   ],
+   "graphics_sha256": "09f11d8a4ab78ecbb8bf7afafd7694aeff8841d1185ba5d0112e2c3ba5143640"
   },
   "R32": {
    "footprint": "zudo-led-lamp:R2512",
@@ -491,7 +546,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S3_A"]
-   ]
+   ],
+   "graphics_sha256": "5c2295e70e9cf6da07c181defd864718bc8ad879a0071a52da1b97615b62e0fc"
   },
   "R33": {
    "footprint": "zudo-led-lamp:R2512",
@@ -499,7 +555,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S4_A"]
-   ]
+   ],
+   "graphics_sha256": "d70c2ec8ae6adf4b30bd6e725cebf00d2c07fa0fe86314d965d0ae513af43044"
   },
   "R34": {
    "footprint": "zudo-led-lamp:R2512",
@@ -507,7 +564,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S5_A"]
-   ]
+   ],
+   "graphics_sha256": "0e05b253e307ecf8dc00992b971bec55a92a896aee6beb9eb720589a1e33b21c"
   },
   "R35": {
    "footprint": "zudo-led-lamp:R2512",
@@ -515,7 +573,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S6_A"]
-   ]
+   ],
+   "graphics_sha256": "07305138dcf38ab740e07b4f11b6d4aa2bcf279a2874082e52d935f087879529"
   },
   "R36": {
    "footprint": "zudo-led-lamp:R2512",
@@ -523,7 +582,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S7_A"]
-   ]
+   ],
+   "graphics_sha256": "69332352fbc3986b0174f3223d3a461d9945242193db234cd8801f07a995814a"
   },
   "R37": {
    "footprint": "zudo-led-lamp:R2512",
@@ -531,7 +591,8 @@
    "pads": [
     ["1", "LED_P"],
     ["2", "LED_S8_A"]
-   ]
+   ],
+   "graphics_sha256": "d7c81c73e496c15b72765226af86ecba3499edbff4bdca727ac2d62de91ae5c1"
   },
   "RS1": {
    "footprint": "zudo-led-lamp:R2512",
@@ -539,7 +600,8 @@
    "pads": [
     ["1", "V15"],
     ["2", "SET"]
-   ]
+   ],
+   "graphics_sha256": "26bc7d9c2709681a44033cea370a8cdbc08444b76f99b1529b1a3977b9e72743"
   },
   "RT1": {
    "footprint": "zudo-led-lamp:R0603",
@@ -547,7 +609,8 @@
    "pads": [
     ["1", "NTC_SENSE"],
     ["2", "GND"]
-   ]
+   ],
+   "graphics_sha256": "ecd7cb8c9370aad678f5188bedbdd15c22e2804ff11fc118b86a043f0f43cb6e"
   },
   "RV1": {
    "footprint": "zudo-led-lamp:POT-TH_RK10J11E0034",
@@ -560,7 +623,8 @@
     ["MP2", "unconnected-(RV1-DUMMY-PadMP2)"],
     ["MP3", "unconnected-(RV1-SUPPORT-PadMP3)"],
     ["MP4", "unconnected-(RV1-SUPPORT-PadMP4)"]
-   ]
+   ],
+   "graphics_sha256": "cd6ff223e29e589ca65392fe17e34ca482f52b43c31b65ae0c13a6871da3d134"
   },
   "SW2": {
    "footprint": "zudo-led-lamp:SW-TH_SS-12D01-G020",
@@ -569,14 +633,16 @@
     ["1", "V15"],
     ["2", "V15_FUSED"],
     ["3", "unconnected-(SW2-Pad3)"]
-   ]
+   ],
+   "graphics_sha256": "5ed3dddd86ccd341a8379ba2b60d81f961fddea0fd5bcc3c35bfafb35098fce9"
   },
   "TP1": {
    "footprint": "zudo-led-lamp:TestPad_D1.5mm",
    "placement": [21.0, 58.4, 180.0, "Top"],
    "pads": [
     ["1", "CTRL"]
-   ]
+   ],
+   "graphics_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
   },
   "U2": {
    "footprint": "zudo-led-lamp:MSOP-8_L3.0-W3.0-P0.65-LS4.9-BL-EP1.8",
@@ -591,7 +657,8 @@
     ["7", "unconnected-(U2-NC-Pad7)"],
     ["8", "V15"],
     ["9", "GND"]
-   ]
+   ],
+   "graphics_sha256": "c73e5a2bce34db85730304979509c0cd1b22115900453fc227a00d11ca5c3c31"
   },
   "U3": {
    "footprint": "zudo-led-lamp:TSSOP-20_L6.5-W4.4-P0.65-LS6.4-BL",
@@ -635,7 +702,8 @@
     ["7", "BRIGHT_ADC"],
     ["8", "unconnected-(U3-PA1-Pad8)"],
     ["9", "UART_TX"]
-   ]
+   ],
+   "graphics_sha256": "aa0d92aacda8a1f858a92dfffda51276a2248339bd89240988bbff564229747e"
   },
   "U4": {
    "footprint": "zudo-led-lamp:TSOT-26_L2.9-W1.6-P0.95-LS2.8-BL",
@@ -647,7 +715,8 @@
     ["4", "GND"],
     ["5", "SW_LOGIC"],
     ["6", "BST"]
-   ]
+   ],
+   "graphics_sha256": "7394d1f67b85cc87555d7361dadb5cce1bae7554818d1d518a8edc9efaf0ce95"
   }
  },
  "bom": {

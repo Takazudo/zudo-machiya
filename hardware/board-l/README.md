@@ -18,16 +18,16 @@ accepted for Machiya, and nothing here approves an order.
 | `boards/board-l/` | KiCad 10 project, generated schematic, hand-routed PCB |
 | `symbols/`, `footprints/` | Project library, limited to the 21 footprints Board L uses |
 | `analysis/led-margin-52/` | LED peak-current calculation behind the firmware CTRL ceiling |
-| `port-manifest.json` | Upstream path and SHA-256 of all 144 ported files, with the reason for each change |
+| `port-manifest.json` | Upstream path and SHA-256 of all 144 ported files, plus the current SHA-256 and reason for each change |
 
-The directory keeps the upstream relative layout, so 136 files are byte-identical and stay
+The directory keeps the upstream relative layout, so 134 files are byte-identical and stay
 comparable. Edit the spec, never the generated schematic:
 
 ```sh
 python3 -B hardware/board-l/scripts/schgen/gen_schematic.py board_l_spec
 ```
 
-## Eight files changed
+## Ten files changed
 
 - **`board-l.kicad_pcb`:** the `LCSC Part` field of 20 footprints named the wrong part.
   Affected: C13, C15–C18, C20–C22, C24, R21, R27, R30–R37 and RT1. The `LCSC` field, the
@@ -37,16 +37,22 @@ python3 -B hardware/board-l/scripts/schgen/gen_schematic.py board_l_spec
   wrong codes came from. Each land was imported with the code of one arbitrary part, which
   every other part placed on it inherited. The field is gone, so the spec supplies the code.
 - **`verify_power_switch.py`:** no longer compares a second footprint copy that was not ported.
+- **Two firmware READMEs:** a note at the top says which upstream statements, such as CI coverage,
+  do not apply here.
 
 ## Compared with the boards ordered on 2026-09-19
 
-Tracks, vias, the zone, graphics, mounting holes, placement, rotation, side and pad nets are
-identical. BOM codes match the spec, and CPL positions match the PCB. The CPL turns RV1 by
+Tracks, vias, the zone, board-level rectangles, mounting holes, placement, rotation, side and pad
+nets are identical. BOM codes match the spec, and CPL positions match the PCB. The CPL turns RV1 by
 180° as an assembler-side correction; it is not a footprint rotation.
 
-One difference remains, and it is a decision, not an error. **J3 (SWD header) was ordered
-fitted, but the current source marks it DNP, "hand-fit".** Whether received boards carry it
-is unknown until someone looks.
+Two differences remain, apart from the file paths of the 3D models:
+
+- **J3 (SWD header) was ordered fitted, but the current source marks it DNP, "hand-fit".** This is
+  a decision, not an error. Whether received boards carry it is unknown until someone looks.
+- **SW2 has one zero-length back-silkscreen line at (4.4, −0.98) that the ordered file lacks.**
+  Upstream removed it from the release copy because KiCad 10.0.0 exported it as an invalid Gerber
+  aperture. The source keeps it, as upstream does. Handle it again before any new Gerber export.
 
 ## Electrical limits to keep in view
 
@@ -73,7 +79,7 @@ component evidence is not built yet.
 - **Board P and SWD adapter files.** Machiya uses the shared P15 board instead. Its mating with
   Board L is checked in issue #8.
 
-Links inside the byte-identical firmware documents still point to upstream paths.
+Links inside the firmware documents still point to upstream paths.
 
 ## Licence
 

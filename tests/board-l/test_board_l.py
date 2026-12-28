@@ -134,6 +134,15 @@ class Rejects(unittest.TestCase):
         tree, fps = altered_board('(drill 0.3)', '(drill 0.4)')
         self.assertIn('via: differs from the 2026-09-19 board', c.check_against_order(tree, fps, ORDER))
 
+    def test_changed_footprint_graphics(self):
+        for ref in ('SW2', 'R30'):
+            node = copy.deepcopy(FPS[ref][0])
+            line = next(i for i in c.find_all(node, 'fp_line') if not c.is_zero_length(i))
+            c.find_all(line, 'end')[0][1] = ('atom', '9')
+            self.assertEqual(c.check_against_order(TREE, {**FPS, ref: [node]}, ORDER),
+                             [f'{ref}: footprint graphics changed'])
+        self.assertEqual(sum(c.is_zero_length(i) for i in c.find_all(FPS['SW2'][0], 'fp_line')), 1)
+
     def test_wrong_bom_and_cpl(self):
         order = copy.deepcopy(ORDER)
         order['bom']['R30'] = 'C459674'
@@ -157,6 +166,9 @@ class Rejects(unittest.TestCase):
         bad = copy.deepcopy(MANIFEST)
         entry = next(e for e in bad['files'] if e['status'] == 'identical')
         entry['upstream_sha256'] = '0' * 64
+        self.assertEqual(len(c.check_manifest(bad)), 1)
+        bad = copy.deepcopy(MANIFEST)
+        next(e for e in bad['files'] if e['status'] == 'modified')['sha256'] = '0' * 64
         self.assertEqual(len(c.check_manifest(bad)), 1)
         bad = copy.deepcopy(MANIFEST)
         bad['files'].pop()

@@ -36,6 +36,7 @@
    "upstream": "products/led-lamp/boards/board-l/board-l.kicad_pcb",
    "upstream_sha256": "1d9dc7a70d10216b25cd40eb5f9dafa60eacdffa0a1fddda04e9ff6c0eab765b",
    "status": "modified",
+   "sha256": "a7c86233612e2392f6b90de85318502e529a12f5ef0a3fd93b9ad5e26b58391d",
    "change": "LCSC Part corrected on 20 footprints to the generator spec code; no other byte changed."
   },
   {
@@ -67,6 +68,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/C0603.kicad_mod",
    "upstream_sha256": "7906b32d683ca5f0fe3ec26dbae726a88e1ba98c1ceac52ba0f2c7f69534dbb4",
    "status": "modified",
+   "sha256": "cb3bbaec0a351c2b7bc83e84137da912dcc3cf47e7841593c774d216039651a8",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -74,6 +76,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/C0805.kicad_mod",
    "upstream_sha256": "899b4b130452a41ac8cdc60c93960ddec18dda2b4af0d2f9c83898f7caf84d7f",
    "status": "modified",
+   "sha256": "f00f57c62a18dd90ea6b005ca38e821cc80bfb6dfce33d233d70d4b3e18bb75e",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -81,6 +84,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/C1206.kicad_mod",
    "upstream_sha256": "78801404ade843b3a03170aea42ae1c770e7f32bc96c3f6c7789dc9bf1588c25",
    "status": "modified",
+   "sha256": "57002b9eb03ffc4c5d7d86e2a953dd93f22d50325b7bf102f90d957fc24d6759",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -142,6 +146,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/R0603.kicad_mod",
    "upstream_sha256": "3eae896b8822c03975f32ad2ef62f7d2ec9842ed97a85d8476e03dcc16f638f1",
    "status": "modified",
+   "sha256": "3936d76a657151580da56c3c7891106b27721431a6a4bc53d4c82ef673a732b0",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -149,6 +154,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/R0805.kicad_mod",
    "upstream_sha256": "a4f7383f4423665170eff7bb6c7d345d714e23e934b7254520e9aefaf93b0666",
    "status": "modified",
+   "sha256": "2aa65827b579b18d084455d5cc5def4434cc9872d903e1352f37ed95abf38b1e",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -156,6 +162,7 @@
    "upstream": "products/led-lamp/footprints/kicad/zudo-led-lamp.pretty/R2512.kicad_mod",
    "upstream_sha256": "3b41f0750fa99a09339fba7a6f3f52c0c695003fe1b17695adf397dd491f6a7a",
    "status": "modified",
+   "sha256": "a2a80dbfeacbc7a0c58056bcd7b3da82136f72fe98e01da5aa917a43c45af7aa",
    "change": "Removed the LCSC Part of one arbitrary part from this shared passive land."
   },
   {
@@ -229,6 +236,7 @@
    "upstream": "products/led-lamp/scripts/schgen/verify_power_switch.py",
    "upstream_sha256": "bbe07d3496244e46697afbabf90388b1926575e3a0be6f109e4e1b5ebc4398f2",
    "status": "modified",
+   "sha256": "4aff6d13462ef6f9133eda1258f8b5c13718d2de49fe51184560a5f09b9ce7c5",
    "change": "Dropped the comparison with the duplicate master footprint copy, which is not ported."
   },
   {
@@ -259,7 +267,9 @@
    "path": "firmware/board-l/README.md",
    "upstream": "products/led-lamp/firmware/board-l/README.md",
    "upstream_sha256": "84011225e7c32f8310b2a4789da64d15d7aefa61e8021b54ee55a490788ec2fb",
-   "status": "identical"
+   "status": "modified",
+   "sha256": "a0474b6348eeda0cc055f114db1e15aa40369100b4a930ec218a9855ab82fc23",
+   "change": "Added a note that upstream CI and path statements do not apply here."
   },
   {
    "path": "firmware/board-l/provenance/KNOB-AVERAGING-CONTRACT.md",
@@ -715,7 +725,9 @@
    "path": "firmware/board-l/target/README.md",
    "upstream": "products/led-lamp/firmware/board-l/target/README.md",
    "upstream_sha256": "f9ee2cad8a928533fcd9fe212d9f36af1790bd615c180929d8fa60c67c64537e",
-   "status": "identical"
+   "status": "modified",
+   "sha256": "a27c032d42389cec02b81661b51a2e4c4063b10199a78b191e25706305197a14",
+   "change": "Added a note that upstream CI statements do not apply here."
   },
   {
    "path": "firmware/board-l/target/SOURCES.md",
