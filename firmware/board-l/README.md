@@ -1,8 +1,8 @@
 # Board L firmware source (V72 import) and build-only target skeleton
 
 > **Note for this repository.** The text below is the upstream document from `zudo-pd`.
-> Statements about CI describe upstream: **no CI here runs the host tests or the target
-> build.** Run [`tests/board-l/firmware.sh`](../../tests/board-l/README.md) instead. The
+> Statements about CI describe upstream. Here, CI runs the host tests and the build-only
+> target through [`tests/board-l/firmware.sh`](../../tests/board-l/README.md). The
 > bring-up firmware and the other upstream paths mentioned below were not ported; see the
 > [hardware README](../../hardware/board-l/README.md#not-ported).
 

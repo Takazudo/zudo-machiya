@@ -1,9 +1,9 @@
 # Board L target skeleton (STM32G031F8P6): builds, NEVER flashed
 
 > **Note for this repository.** The text below is the upstream document from `zudo-pd`.
-> `.github/workflows/firmware-host-tests.yml` does not exist here, and **no CI here runs the
-> host tests, the target build or `check-incremental`.** Run
-> [`tests/board-l/firmware.sh`](../../../tests/board-l/README.md) instead.
+> `.github/workflows/firmware-host-tests.yml` does not exist here. The `boards` job in
+> `validate.yml` runs the host tests, the target build and `check-incremental` through
+> [`tests/board-l/firmware.sh`](../../../tests/board-l/README.md).
 
 This is a minimal target layer on top of the unchanged V72 import in `../src/`.
 

@@ -26,3 +26,6 @@ __pycache__/
 *.log
 npm-debug.log*
 pnpm-debug.log*
+
+# Wrangler scratch
+.wrangler/

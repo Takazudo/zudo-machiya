@@ -56,6 +56,20 @@ def with_jout1(change):
     return board
 
 
+def rail_probes():
+    """A block inside each of the eight rails, between two pilots. Quarter 0 is the front."""
+    p = LAMP.params
+    for quarter in range(4):
+        for z in p.rows:
+            probe = fit.block(-0.3, 0.3, -p.rail_face + 1, -p.rail_face + 3, z - 0.3, z + 0.3)
+            yield quarter, z, probe.rotate((0, 0, 90 * quarter))
+
+
+def missing_rails(frame):
+    return [(quarter, z) for quarter, z, probe in rail_probes()
+            if fit.shared(probe, frame) < probe.volume() - 0.005]
+
+
 class Accepted(unittest.TestCase):
     def test_nothing_overlaps(self):
         self.assertEqual(FIT.collisions(), {})
@@ -67,13 +81,13 @@ class Accepted(unittest.TestCase):
         self.assertEqual(FIT.bounds(), [[-59.65, -59.65, -7.0], [59.65, 59.65, 155.7]])
 
     def test_rails_are_part_of_the_frame(self):
-        frame = LAMP.pieces['N2'].solid
-        self.assertEqual(len(frame.Solids()), 1)
-        p = LAMP.params
-        for z in p.rows:
-            # Between two pilots, in the middle of the rail.
-            probe = fit.block(-0.3, 0.3, -p.rail_face + 1, -p.rail_face + 3, z - 0.3, z + 0.3)
-            self.assertAlmostEqual(fit.shared(probe, FIT.bodies['N2']), probe.volume(), places=2)
+        self.assertEqual(len(LAMP.pieces['N2'].solid.Solids()), 1)
+        self.assertEqual(missing_rails(FIT.bodies['N2']), [])
+
+    def test_each_missing_rail_is_caught(self):
+        for quarter, z, probe in rail_probes():
+            with self.subTest(side=quarter, z=z):
+                self.assertEqual(missing_rails(FIT.bodies['N2'] - probe), [(quarter, z)])
 
     def test_report_matches_the_boards(self):
         report = json.loads((ROOT / 'mechanical/fit-report.json').read_text())

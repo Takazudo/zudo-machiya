@@ -268,7 +268,7 @@
    "upstream": "products/led-lamp/firmware/board-l/README.md",
    "upstream_sha256": "84011225e7c32f8310b2a4789da64d15d7aefa61e8021b54ee55a490788ec2fb",
    "status": "modified",
-   "sha256": "a0474b6348eeda0cc055f114db1e15aa40369100b4a930ec218a9855ab82fc23",
+   "sha256": "8c3db0e1c9d979705e4f727392c467530616715a3aa39fb4c0c8e910d2862c12",
    "change": "Added a note that upstream CI and path statements do not apply here."
   },
   {
@@ -726,7 +726,7 @@
    "upstream": "products/led-lamp/firmware/board-l/target/README.md",
    "upstream_sha256": "f9ee2cad8a928533fcd9fe212d9f36af1790bd615c180929d8fa60c67c64537e",
    "status": "modified",
-   "sha256": "a27c032d42389cec02b81661b51a2e4c4063b10199a78b191e25706305197a14",
+   "sha256": "96173dc035f2e2602908bc062c4a240a521594d8b7e28f837d7c60d8760aa994",
    "change": "Added a note that upstream CI statements do not apply here."
   },
   {
