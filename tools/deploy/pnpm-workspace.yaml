@@ -4,3 +4,7 @@ allowBuilds:
   esbuild: false
   sharp: false
   workerd: false
+trustPolicyExclude:
+  - '@takazudo/*'
+minimumReleaseAgeExclude:
+  - '@takazudo/*'
