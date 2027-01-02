@@ -7,6 +7,7 @@ import { zudoDoc } from "@takazudo/zudo-doc/config";
 // esbuild with `--platform=neutral`, a graph the circuit config never joins.
 const site = zudoDoc({
   siteName: "Machiya",
+  siteDescription: "Machiya は、USB-C で給電し、底のつまみで明るさを変える LED ランプです。回路、基板、ファームウェア、筐体の設計と、実物での確認が必要な項目をまとめています。",
   // Required by the v1 asset URLs (FOOTPRINT_ASSET_BASE / MODEL_ASSET_BASE
   // in the package are root-absolute) — this already is the default, kept
   // explicit so it is never accidentally changed.

@@ -1,6 +1,8 @@
 # サイトの検査と公開
 
-`doc/dist` を Cloudflare Workers の静的配信に載せるための道具です。**まだ一度も公開していません。** main へのマージだけでは何も公開されません。
+設計ドキュメントは <https://zudo-machiya.zudolab.dev/> で公開しています。Cloudflare Workers が `doc/dist` の静的ファイルを配信します。
+
+[初回の公開](https://github.com/Takazudo/zudo-machiya/actions/runs/52477277437)では、公開後の検査を含む 5 ジョブがすべて成功しました。自動公開を有効にする前の [main への push](https://github.com/Takazudo/zudo-machiya/actions/runs/53095307407) では、`deploy` と `live` はスキップされました。各版の公開結果は、その push の `deploy` と `live` で確認します。
 
 ## 公開が動く条件
 
@@ -40,7 +42,7 @@
 | 初回（Worker を作る） | Workers 製品全体の Admin。対象は `CLOUDFLARE_ACCOUNT_ID` のアカウントだけ |
 | Worker ができたあと | Worker `zudo-machiya` だけの Editor。必ず入れ替え、初回のトークンは失効させる |
 
-ゾーン、DNS、KV、R2、D1 の権限は付けません。根拠は [Cloudflare の権限の説明](https://developers.cloudflare.com/workers/authorization/workers/)です。Editor では Worker を作れず、旧来の Workers Scripts → Edit も Editor に当たると書かれています。実際のトークンではまだ試していません。初回の作成が拒否されたら、まず Admin になっているかを確かめます。
+ゾーン、DNS、KV、R2、D1 の権限は付けません。根拠は [Cloudflare の権限の説明](https://developers.cloudflare.com/workers/authorization/workers/)です。Editor では Worker を作れず、旧来の Workers Scripts → Edit も Editor に当たると書かれています。初回の作成が拒否されたら、まず Admin になっているかを確かめます。
 
 ## 元に戻す
 
